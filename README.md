@@ -7,6 +7,34 @@ Proyecto de **ISY0101 · Ingeniería de Soluciones con IA**:
 - **EP2** — Desarrollo de un Agente Funcional con framework, memoria y planificación (IE1–IE10).
 - **EP3** — Observabilidad: métricas, trazas por etapa, dashboard, evaluación y privacidad.
 
+## Evaluación Final Transversal (EFT)
+
+[Notebook completo](notebooks/ContigoAI_EFT.ipynb) · [Ejecución y alcance](docs/EFT.md) ·
+[Pauta](docs/pautas/EFT_ISY0101_Estudiante.pdf)
+
+La versión EFT incorpora el código y el corpus en un notebook ejecutable en
+Jupyter/Colab. Corrige las variantes sin tilde en clasificación y protocolo,
+registra códigos HTTP del LLM y permite filtrar el dashboard por lote de evaluación.
+
+```powershell
+python pruebas/test_eft.py
+python pruebas/test_ep3.py
+python pruebas/run_evidencia_eft.py --sin-llm
+python -m uvicorn src.api:app --host 127.0.0.1 --port 8000 --no-access-log
+```
+
+También puedes usar `EVALUAR_EFT.bat` y `INICIAR_EFT.bat`.
+Para pruebas con el proveedor configurado: `python pruebas/run_evidencia_eft.py --con-llm`.
+La evidencia se conserva en `pruebas/evidencia/eft/`; cada lote incluye métricas,
+versiones y huellas del código. La evaluación falla si hay desaciertos o errores.
+
+El notebook utiliza un LLM simulado por defecto, con grafo, RAG y memoria reales.
+Activa `USAR_LLM_REAL` para usar Groq mediante una clave introducida de forma oculta.
+Reinicia el kernel antes de cambiar el motor de embeddings o volver a ejecutar todo.
+
+La entrega académica también requiere el informe PDF y la defensa individual.
+El caso actual sigue siendo ficticio y debe ser confirmado con el docente.
+
 ## Empezar con la tercera entrega (Windows)
 
 Desde esta carpeta, en PowerShell:

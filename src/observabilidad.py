@@ -89,12 +89,18 @@ def medir_nodo(nombre):
     return decorador
 
 
-def registrar_llm(*, entrada=None, salida=None, reintento=False):
+def registrar_llm(*, entrada=None, salida=None, reintento=False, http_status=None, error_transporte=None):
     registro = _ACTUAL.get()
     if registro is None:
         return
     if reintento:
         registro["reintentos_llm"] += 1
+    # Solo códigos y categorías cerradas; nunca URL, body, headers o excepciones.
+    if isinstance(http_status, int) and not isinstance(http_status, bool) and 100 <= http_status <= 599:
+        clave = str(http_status)
+        registro["http_llm"][clave] = registro["http_llm"].get(clave, 0) + 1
+    if error_transporte in {"timeout", "conexion"}:
+        registro["errores_transporte_llm"][error_transporte] = registro["errores_transporte_llm"].get(error_transporte, 0) + 1
     for nombre, valor in (("tokens_entrada", entrada), ("tokens_salida", salida)):
         if isinstance(valor, int) and not isinstance(valor, bool) and valor >= 0:
             registro[nombre] = (registro[nombre] or 0) + valor
@@ -152,7 +158,8 @@ class Observatorio:
             "trace_id": uuid.uuid4().hex, "fecha": ahora(), "origen": origen,
             "estado": "ok", "error_tipo": None, "caracteres_entrada": caracteres,
             "caracteres_salida": 0, "tokens_entrada": None, "tokens_salida": None,
-            "reintentos_llm": 0, "eventos": [], "rss_inicio_mb": memoria_mb(),
+            "reintentos_llm": 0, "http_llm": {}, "errores_transporte_llm": {},
+            "eventos": [], "rss_inicio_mb": memoria_mb(),
             "intencion": None, "nivel_riesgo": None, "protocolo_activado": None,
             "herramientas": [], "replanificado": False, "evaluacion": None,
             "_inicio": time.perf_counter(),
@@ -191,7 +198,7 @@ class Observatorio:
                 registro["registrada"] = False
                 logging.getLogger(__name__).warning("No se pudo persistir una traza de observabilidad")
 
-    def consultar(self, dias=7, origen=None, estado=None, limite=5000):
+    def consultar(self, dias=7, origen=None, estado=None, limite=5000, lote=None):
         if not 1 <= dias <= 365 or not 1 <= limite <= 10000:
             raise ValueError("Rango de consulta no permitido")
         desde = (datetime.now(timezone.utc) - timedelta(days=dias)).isoformat(timespec="milliseconds")
@@ -200,6 +207,9 @@ class Observatorio:
             if valor:
                 sql += f" AND {campo} = ?"
                 parametros.append(valor)
+        if lote:
+            sql += " AND json_extract(datos, '$.evaluacion.lote') = ?"
+            parametros.append(lote)
         sql += " ORDER BY fecha DESC, trace_id DESC LIMIT ?"
         parametros.append(limite)
         with self.conexion() as con:
@@ -235,6 +245,15 @@ def resumir(registros):
     etapas_resumen.sort(key=lambda e: e["media_ms"], reverse=True)
     fallos = Counter(r["error_tipo"] for r in registros if r["estado"] == "error")
     hallazgos = []
+    http_llm, transporte_llm = Counter(), Counter()
+    for registro in registros:
+        http_llm.update(registro.get("http_llm", {}))
+        transporte_llm.update(registro.get("errores_transporte_llm", {}))
+    if any(int(codigo) >= 400 for codigo in http_llm) or transporte_llm:
+        hallazgos.append({"tipo": "proveedor", "evidencia":
+                          "Respuestas HTTP del LLM: " + json.dumps(dict(http_llm), ensure_ascii=False) +
+                          "; fallos de transporte: " + json.dumps(dict(transporte_llm), ensure_ascii=False),
+                          "accion": "Distinguir errores HTTP, timeouts y reintentos recuperados. Los lotes antiguos no contienen este desglose."})
     if errores:
         hallazgos.append({"tipo": "errores", "evidencia": f"{errores} de {total} ejecuciones terminaron con error.",
                           "accion": "Revisar los spans fallidos y separar fallos controlados de incidentes reales."})
@@ -259,6 +278,7 @@ def resumir(registros):
         "tokens_salida": sum(r["tokens_salida"] or 0 for r in registros),
         "ejecuciones_con_tokens": sum(r["tokens_entrada"] is not None for r in registros),
         "reintentos_llm": sum(r["reintentos_llm"] for r in registros),
+        "http_llm": dict(http_llm), "errores_transporte_llm": dict(transporte_llm),
         "precision_pct": round(100 * correctas / len(evaluadas), 2) if evaluadas else None,
         "casos_evaluados": len(evaluadas), "casos_correctos": correctas,
         "consistencia_pct": round(100 * coincidencias / comparaciones, 2) if comparaciones else None,

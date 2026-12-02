@@ -18,7 +18,7 @@ from agente import Agente  # noqa: E402
 from config import provider_ok, PROVIDER  # noqa: E402
 from observabilidad import ErrorAgente, resumir  # noqa: E402
 
-app = FastAPI(title="ContigoAI", version="3.0.0", description="Agente con memoria, planificación y observabilidad EP3.")
+app = FastAPI(title="ContigoAI", version="4.0.0", description="Agente con memoria, planificación y observabilidad EFT.")
 _AGENTE = Agente()
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 
@@ -109,8 +109,9 @@ def filtros(
     dias: int = Query(default=7, ge=1, le=365),
     origen: Literal["chat", "evaluacion_simulada", "evaluacion_real", "fallo_controlado"] | None = None,
     estado: Literal["ok", "error"] | None = None,
+    lote: str | None = Query(default=None, min_length=1, max_length=100),
 ):
-    return {"dias": dias, "origen": origen, "estado": estado}
+    return {"dias": dias, "origen": origen, "estado": estado, "lote": lote}
 
 
 @app.get("/api/observabilidad/resumen", dependencies=[Depends(autorizar_monitor)])

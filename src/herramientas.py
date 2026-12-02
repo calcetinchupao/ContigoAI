@@ -119,9 +119,9 @@ def evaluar_protocolo_riesgo(mensaje: str, riesgo_previo: str = "ninguno") -> di
 
 
 def detectar_es_riesgo_alto(t: str) -> bool:
-    from deteccion import PALABRAS_RIESGO
+    from deteccion import detectar_riesgo
 
-    return any(p in t for p in PALABRAS_RIESGO)
+    return detectar_riesgo(t) == "alto"
 
 
 def responder_apoyo() -> dict:

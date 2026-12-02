@@ -1,0 +1,44 @@
+CONTIGOAI - IMPLEMENTACIÓN EFT
+
+Implementado en la carpeta original del proyecto:
+- Notebook con 49 celdas (40 de código), ejecutado completo en Jupyter local.
+- Corrección de tildes y Unicode en intención/riesgo y protocolo.
+- Códigos HTTP y fallos de transporte en observabilidad, sin textos privados.
+- Filtro por lote en dashboard, resumen, trazas y exportaciones.
+- Evaluación reproducible EFT y lanzadores Windows.
+
+PRUEBAS
+EFT: 10/10.
+EP3: 18/18.
+EP2 con FastEmbed local: 6/6.
+Pipeline EP1: 6/6 escenarios y recuperación RAG.
+Notebook: 40/40 celdas de código ejecutadas, sin errores (LLM simulado, TF-IDF).
+Dashboard: filtros y métricas revisados en navegador.
+
+LLM REAL
+Lote: 20261201T000059Z-64071d (identificador UTC).
+Turnos evaluados: 42.
+Casos correctos: 42/42.
+Acierto funcional: 100.0 % (anterior: 85,71 %).
+Consistencia de decisiones: 100.0 %.
+Errores de ejecución: 0.
+Latencia media: 8.83 s.
+Latencia p95: 17.92 s.
+Reintentos HTTP: 99.
+Códigos HTTP: {'200': 42, '429': 99}.
+Tokens de entrada/salida: 54309/13926.
+Un timeout deliberado adicional está separado de los 42 turnos evaluados.
+
+USO
+Notebook: notebooks/ContigoAI_EFT.ipynb. Abrir en Jupyter o subir a Colab.
+El notebook entregado está ejecutado con LLM simulado; activar USAR_LLM_REAL para
+usar Groq con una clave introducida de forma oculta. No se ejecutó en Colab remoto.
+Aplicación: INICIAR_EFT.bat. Evaluación sin proveedor: EVALUAR_EFT.bat.
+Dashboard: http://127.0.0.1:8000/observabilidad, origen LLM real y lote indicado arriba.
+
+ALCANCE
+Las métricas califican decisiones y herramientas en casos sintéticos; no la calidad
+clínica o semántica del texto. La consistencia no implica ausencia de errores fuera
+del conjunto probado. La clasificación sigue siendo por reglas.
+La normalización no elimina los límites/cuotas del proveedor.
+El informe PDF, la validación del caso y la defensa siguen siendo entregables académicos.

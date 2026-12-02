@@ -1,0 +1,15 @@
+{
+  "lote": "20261130T235905Z-a6916e",
+  "modo": "evaluacion_simulada",
+  "embeddings": "tfidf",
+  "correctos": 42,
+  "total": 42,
+  "precision_pct": 100.0,
+  "consistencia_pct": 100.0,
+  "latencia_media_ms": 35.586,
+  "latencia_p95_ms": 45.709,
+  "reintentos_llm": 0,
+  "http_llm": {},
+  "aceptacion_funcional": true,
+  "alcance": "Decisiones del agente en casos sintéticos; no evalúa calidad clínica ni semántica del texto."
+}

@@ -42,6 +42,7 @@ def _chat_openai_compatible(
         try:
             with tramo("llm:http"):
                 r = httpx.post(url, json=payload, headers=headers, timeout=90)
+                registrar_llm(http_status=r.status_code)
                 r.raise_for_status()
             datos = r.json()
             uso = datos.get("usage") or {}
@@ -57,8 +58,9 @@ def _chat_openai_compatible(
                 continue
             raise RuntimeError(f"Error HTTP del proveedor LLM ({e.response.status_code})") from e
         except httpx.HTTPError as e:
+            registrar_llm(error_transporte="timeout" if isinstance(e, httpx.TimeoutException) else "conexion")
             raise RuntimeError("Error de conexión con el proveedor LLM") from e
-    raise RuntimeError("El LLM no respondió tras varios reintentos (exceso de tasa de uso).")
+    raise RuntimeError("El LLM no respondió tras varios reintentos por errores HTTP transitorios.")
 
 
 def _chat_ollama(sistema: str, usuario: str) -> str:
@@ -75,11 +77,14 @@ def _chat_ollama(sistema: str, usuario: str) -> str:
     try:
         with tramo("llm:http"):
             r = httpx.post(url, json=payload, timeout=240)
+            registrar_llm(http_status=r.status_code)
             r.raise_for_status()
         datos = r.json()
         registrar_llm(entrada=datos.get("prompt_eval_count"), salida=datos.get("eval_count"))
         return datos["message"]["content"]
     except (httpx.HTTPError, KeyError) as e:
+        if isinstance(e, httpx.RequestError):
+            registrar_llm(error_transporte="timeout" if isinstance(e, httpx.TimeoutException) else "conexion")
         raise RuntimeError(
             "No se pudo conectar con Ollama. Verifica: ollama serve y ollama pull llama3.2"
         ) from e

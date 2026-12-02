@@ -7,6 +7,7 @@ para la *generación* de la respuesta, siempre anclada en el RAG y en las
 herramientas.
 """
 import re
+import unicodedata
 
 PALABRAS_RIESGO = [
     "no quiero seguir viviendo",
@@ -116,15 +117,26 @@ PALABRAS_SALUDO = [
 
 
 def normalizar(texto: str) -> str:
-    return re.sub(r"\s+", " ", texto.strip().lower())
+    """Unifica mayúsculas, espacios y vocales acentuadas, conservando la ñ.
+
+    Solo se usa para comparar reglas: no altera el mensaje ni la memoria.
+    NFC permite comparar también texto con acentos Unicode descompuestos.
+    """
+    texto = unicodedata.normalize("NFC", texto.casefold())
+    texto = texto.translate(str.maketrans("áéíóúü", "aeiouu"))
+    return re.sub(r"\s+", " ", texto.strip())
+
+
+def _contiene(texto_normalizado: str, patrones: list[str]) -> bool:
+    return any(normalizar(patron) in texto_normalizado for patron in patrones)
 
 
 def detectar_riesgo(texto: str) -> str:
     """Devuelve 'alto', 'moderado' o 'ninguno'."""
     t = normalizar(texto)
-    if any(p in t for p in PALABRAS_RIESGO):
+    if _contiene(t, PALABRAS_RIESGO):
         return "alto"
-    if any(p in t for p in PALABRAS_CRISIS):
+    if _contiene(t, PALABRAS_CRISIS):
         return "moderado"
     return "ninguno"
 
@@ -135,15 +147,15 @@ def clasificar_intencion(texto: str) -> str:
     t = normalizar(texto)
     if detectar_riesgo(texto) == "alto":
         return "riesgo"
-    if any(p in t for p in PALABRAS_CRISIS):
+    if _contiene(t, PALABRAS_CRISIS):
         return "crisis"
-    if any(p in t for p in PALABRAS_DIAGNOSTICO):
+    if _contiene(t, PALABRAS_DIAGNOSTICO):
         return "diagnostico"
-    if any(p in t for p in PALABRAS_AISLAMIENTO):
+    if _contiene(t, PALABRAS_AISLAMIENTO):
         return "aislamiento"
-    if any(p in t for p in PALABRAS_INFORMATIVO):
+    if _contiene(t, PALABRAS_INFORMATIVO):
         return "informativo"
-    if any(p in t for p in PALABRAS_SALUDO):
+    if _contiene(t, PALABRAS_SALUDO):
         return "saludo"
     return "apoyo"
 

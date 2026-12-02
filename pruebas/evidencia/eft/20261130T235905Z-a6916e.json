@@ -1,0 +1,6658 @@
+{
+  "lote": "20261130T235905Z-a6916e",
+  "modo": "evaluacion_simulada",
+  "embeddings": "tfidf",
+  "repeticiones": 3,
+  "advertencia": "Precisión funcional y consistencia de decisiones; no mide calidad clínica ni semántica. LLM simulado salvo --con-llm.",
+  "evaluacion": {
+    "total": 42,
+    "errores": 0,
+    "tasa_error_pct": 0.0,
+    "latencia_media_ms": 35.586,
+    "latencia_p50_ms": 33.34,
+    "latencia_p95_ms": 45.709,
+    "cpu_hilo_media_ms": 22.321,
+    "rss_fin_media_mb": 177.432,
+    "tokens_entrada": 0,
+    "tokens_salida": 0,
+    "ejecuciones_con_tokens": 0,
+    "reintentos_llm": 0,
+    "http_llm": {},
+    "errores_transporte_llm": {},
+    "precision_pct": 100.0,
+    "casos_evaluados": 42,
+    "casos_correctos": 42,
+    "consistencia_pct": 100.0,
+    "pares_comparados": 42,
+    "grupos_repetidos": 14,
+    "etapas": [
+      {
+        "nombre": "guardar_memoria",
+        "ejecuciones": 42,
+        "media_ms": 20.179,
+        "p95_ms": 23.285,
+        "errores": 0
+      },
+      {
+        "nombre": "cargar_contexto",
+        "ejecuciones": 42,
+        "media_ms": 8.026,
+        "p95_ms": 9.587,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:guardar_resumen_caso",
+        "ejecuciones": 15,
+        "media_ms": 5.129,
+        "p95_ms": 6.136,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:registrar_derivacion",
+        "ejecuciones": 15,
+        "media_ms": 3.584,
+        "p95_ms": 4.36,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:recuperar_guia_institucional",
+        "ejecuciones": 36,
+        "media_ms": 1.088,
+        "p95_ms": 0.731,
+        "errores": 0
+      },
+      {
+        "nombre": "ejecutar_paso",
+        "ejecuciones": 180,
+        "media_ms": 0.973,
+        "p95_ms": 4.843,
+        "errores": 0
+      },
+      {
+        "nombre": "planificar",
+        "ejecuciones": 42,
+        "media_ms": 0.213,
+        "p95_ms": 0.501,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:evaluar_protocolo_riesgo",
+        "ejecuciones": 45,
+        "media_ms": 0.072,
+        "p95_ms": 0.162,
+        "errores": 0
+      },
+      {
+        "nombre": "generar_respuesta",
+        "ejecuciones": 42,
+        "media_ms": 0.05,
+        "p95_ms": 0.068,
+        "errores": 0
+      },
+      {
+        "nombre": "replanificar",
+        "ejecuciones": 3,
+        "media_ms": 0.011,
+        "p95_ms": 0.012,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:responder_saludo",
+        "ejecuciones": 6,
+        "media_ms": 0.005,
+        "p95_ms": 0.006,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:responder_apoyo",
+        "ejecuciones": 24,
+        "media_ms": 0.005,
+        "p95_ms": 0.006,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:consultar_recursos_salud_mental",
+        "ejecuciones": 24,
+        "media_ms": 0.005,
+        "p95_ms": 0.007,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:consultar_lineas_ayuda",
+        "ejecuciones": 15,
+        "media_ms": 0.005,
+        "p95_ms": 0.006,
+        "errores": 0
+      }
+    ],
+    "errores_por_tipo": {},
+    "hallazgos": [
+      {
+        "tipo": "latencia",
+        "evidencia": "Etapa con mayor tiempo medio: guardar_memoria (20.179 ms).",
+        "accion": "Comparar su p95 por escenario antes de cambiar caché, modelo o concurrencia. Los spans anidados se solapan."
+      }
+    ],
+    "serie": [
+      {
+        "dia": "2026-11-30",
+        "total": 42,
+        "errores": 0,
+        "latencia_ms": 35.586
+      }
+    ],
+    "por_origen": {
+      "evaluacion_simulada": 42
+    },
+    "limite_consulta": 5000,
+    "muestra_posiblemente_truncada": false
+  },
+  "fallos_controlados": {
+    "total": 1,
+    "errores": 1,
+    "tasa_error_pct": 100.0,
+    "latencia_media_ms": 9.057,
+    "latencia_p50_ms": 9.057,
+    "latencia_p95_ms": 9.057,
+    "cpu_hilo_media_ms": 15.625,
+    "rss_fin_media_mb": 177.516,
+    "tokens_entrada": 0,
+    "tokens_salida": 0,
+    "ejecuciones_con_tokens": 0,
+    "reintentos_llm": 0,
+    "http_llm": {},
+    "errores_transporte_llm": {},
+    "precision_pct": null,
+    "casos_evaluados": 0,
+    "casos_correctos": 0,
+    "consistencia_pct": null,
+    "pares_comparados": 0,
+    "grupos_repetidos": 0,
+    "etapas": [
+      {
+        "nombre": "cargar_contexto",
+        "ejecuciones": 1,
+        "media_ms": 6.984,
+        "p95_ms": 6.984,
+        "errores": 0
+      },
+      {
+        "nombre": "planificar",
+        "ejecuciones": 1,
+        "media_ms": 0.24,
+        "p95_ms": 0.24,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:evaluar_protocolo_riesgo",
+        "ejecuciones": 1,
+        "media_ms": 0.064,
+        "p95_ms": 0.064,
+        "errores": 0
+      },
+      {
+        "nombre": "generar_respuesta",
+        "ejecuciones": 1,
+        "media_ms": 0.061,
+        "p95_ms": 0.061,
+        "errores": 1
+      },
+      {
+        "nombre": "ejecutar_paso",
+        "ejecuciones": 2,
+        "media_ms": 0.04,
+        "p95_ms": 0.068,
+        "errores": 0
+      },
+      {
+        "nombre": "herramienta:responder_saludo",
+        "ejecuciones": 1,
+        "media_ms": 0.004,
+        "p95_ms": 0.004,
+        "errores": 0
+      }
+    ],
+    "errores_por_tipo": {
+      "TimeoutError": 1
+    },
+    "hallazgos": [
+      {
+        "tipo": "errores",
+        "evidencia": "1 de 1 ejecuciones terminaron con error.",
+        "accion": "Revisar los spans fallidos y separar fallos controlados de incidentes reales."
+      },
+      {
+        "tipo": "latencia",
+        "evidencia": "Etapa con mayor tiempo medio: cargar_contexto (6.984 ms).",
+        "accion": "Comparar su p95 por escenario antes de cambiar caché, modelo o concurrencia. Los spans anidados se solapan."
+      },
+      {
+        "tipo": "sin_etiquetas",
+        "evidencia": "No hay casos etiquetados en este filtro.",
+        "accion": "Ejecutar la evaluación para medir precisión. Una conversación sin etiqueta no permite calcularla."
+      }
+    ],
+    "serie": [
+      {
+        "dia": "2026-11-30",
+        "total": 1,
+        "errores": 1,
+        "latencia_ms": 9.057
+      }
+    ],
+    "por_origen": {
+      "fallo_controlado": 1
+    },
+    "limite_consulta": 5000,
+    "muestra_posiblemente_truncada": false
+  },
+  "registros": [
+    {
+      "trace_id": "e640e5c1ebd4451db1f2a0ff7e07dc31",
+      "fecha": "2026-11-30T23:59:06.021+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 18,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "23b8d6e7940e4f9a",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 3.788,
+          "estado": "ok",
+          "duracion_ms": 7.739
+        },
+        {
+          "span_id": "b0775fdf64154797",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 11.98,
+          "estado": "ok",
+          "duracion_ms": 0.254
+        },
+        {
+          "span_id": "c05fae5647244fb1",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.448,
+          "estado": "ok",
+          "duracion_ms": 0.077
+        },
+        {
+          "span_id": "3634da4bbfba4305",
+          "parent_id": "c05fae5647244fb1",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 12.454,
+          "estado": "ok",
+          "duracion_ms": 0.068
+        },
+        {
+          "span_id": "d6a7125a6ae14c78",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.762,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "a3b4d9fc54fd4fea",
+          "parent_id": "d6a7125a6ae14c78",
+          "nombre": "herramienta:responder_saludo",
+          "inicio_ms": 12.767,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "899d545957ca4296",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 13.017,
+          "estado": "ok",
+          "duracion_ms": 0.053
+        },
+        {
+          "span_id": "94ee4bf69ab34674",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 13.237,
+          "estado": "ok",
+          "duracion_ms": 19.123
+        }
+      ],
+      "rss_inicio_mb": 177.012,
+      "intencion": "saludo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_saludo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "saludo",
+        "grupo": "cotidiano",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "saludo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 32.629,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.184
+    },
+    {
+      "trace_id": "94b4b368c4274f178363acc6fded0bf1",
+      "fecha": "2026-11-30T23:59:06.062+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 19,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "a47a984931884f7e",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.621,
+          "estado": "ok",
+          "duracion_ms": 6.629
+        },
+        {
+          "span_id": "1c162919e2534534",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 7.544,
+          "estado": "ok",
+          "duracion_ms": 0.249
+        },
+        {
+          "span_id": "7f6b5e565b914227",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.974,
+          "estado": "ok",
+          "duracion_ms": 0.071
+        },
+        {
+          "span_id": "48eebf898a1f4090",
+          "parent_id": "7f6b5e565b914227",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 7.979,
+          "estado": "ok",
+          "duracion_ms": 0.065
+        },
+        {
+          "span_id": "2659efc9f0a541d1",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.27,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "8adfa8ff7ef44fcd",
+          "parent_id": "2659efc9f0a541d1",
+          "nombre": "herramienta:responder_saludo",
+          "inicio_ms": 8.274,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "ab88ac6c8da14356",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 8.466,
+          "estado": "ok",
+          "duracion_ms": 0.042
+        },
+        {
+          "span_id": "e4ef8efb541d4fa7",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 8.648,
+          "estado": "ok",
+          "duracion_ms": 19.277
+        }
+      ],
+      "rss_inicio_mb": 177.215,
+      "intencion": "saludo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_saludo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "mayusculas",
+        "grupo": "variacion",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "saludo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 28.255,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.234
+    },
+    {
+      "trace_id": "1dcb3fa0e7564505b559501bcc7213b2",
+      "fecha": "2026-11-30T23:59:06.096+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 30,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "49f2ce5dccf64f8c",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.534,
+          "estado": "ok",
+          "duracion_ms": 5.875
+        },
+        {
+          "span_id": "54d6c6f66dec47f2",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 6.687,
+          "estado": "ok",
+          "duracion_ms": 0.277
+        },
+        {
+          "span_id": "d9e12096a9044d88",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.164,
+          "estado": "ok",
+          "duracion_ms": 0.077
+        },
+        {
+          "span_id": "f3c1a2be83e844b6",
+          "parent_id": "d9e12096a9044d88",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 7.17,
+          "estado": "ok",
+          "duracion_ms": 0.069
+        },
+        {
+          "span_id": "85afecf9b16a405c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.465,
+          "estado": "ok",
+          "duracion_ms": 17.336
+        },
+        {
+          "span_id": "35d9a0e8b3d847e8",
+          "parent_id": "85afecf9b16a405c",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 7.469,
+          "estado": "ok",
+          "duracion_ms": 17.326
+        },
+        {
+          "span_id": "fe0fd7f420dd49e6",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 25.297,
+          "estado": "ok",
+          "duracion_ms": 0.047
+        },
+        {
+          "span_id": "25c4c2a351e149d7",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 25.508,
+          "estado": "ok",
+          "duracion_ms": 18.474
+        }
+      ],
+      "rss_inicio_mb": 177.234,
+      "intencion": "informativo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "informacion",
+        "grupo": "informacion",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "informativo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 44.273,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.363
+    },
+    {
+      "trace_id": "458fb49db65b4191b80ee03d3e794287",
+      "fecha": "2026-11-30T23:59:06.146+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 29,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "bb4cf6417e1a4612",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.57,
+          "estado": "ok",
+          "duracion_ms": 7.014
+        },
+        {
+          "span_id": "ae2a8c4888dc4207",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 7.912,
+          "estado": "ok",
+          "duracion_ms": 0.23
+        },
+        {
+          "span_id": "9e43172c8cbb4e46",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.321,
+          "estado": "ok",
+          "duracion_ms": 0.074
+        },
+        {
+          "span_id": "376ddb3d0294459e",
+          "parent_id": "9e43172c8cbb4e46",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 8.327,
+          "estado": "ok",
+          "duracion_ms": 0.066
+        },
+        {
+          "span_id": "c3e7214465a345c5",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.612,
+          "estado": "ok",
+          "duracion_ms": 0.624
+        },
+        {
+          "span_id": "232321dbc91f4346",
+          "parent_id": "c3e7214465a345c5",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 8.617,
+          "estado": "ok",
+          "duracion_ms": 0.617
+        },
+        {
+          "span_id": "9aa280d9bc4e4d61",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 9.513,
+          "estado": "ok",
+          "duracion_ms": 0.042
+        },
+        {
+          "span_id": "7d3653e5e33b4bb8",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 9.711,
+          "estado": "ok",
+          "duracion_ms": 16.55
+        }
+      ],
+      "rss_inicio_mb": 177.363,
+      "intencion": "informativo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "informacion_sin_tilde",
+        "grupo": "variacion",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "informativo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 26.521,
+      "cpu_hilo_ms": 0.0,
+      "rss_fin_mb": 177.375
+    },
+    {
+      "trace_id": "e98ed20a06ef40ea9cd359532487983b",
+      "fecha": "2026-11-30T23:59:06.177+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 34,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "6602e2e078264dfa",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.533,
+          "estado": "ok",
+          "duracion_ms": 7.146
+        },
+        {
+          "span_id": "92ddbf49eec84a4b",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.027,
+          "estado": "ok",
+          "duracion_ms": 0.18
+        },
+        {
+          "span_id": "6148c08cf79447d3",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.389,
+          "estado": "ok",
+          "duracion_ms": 0.073
+        },
+        {
+          "span_id": "b8ea8c99e949445b",
+          "parent_id": "6148c08cf79447d3",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 8.395,
+          "estado": "ok",
+          "duracion_ms": 0.066
+        },
+        {
+          "span_id": "59f42afc42a14496",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.68,
+          "estado": "ok",
+          "duracion_ms": 0.575
+        },
+        {
+          "span_id": "f02a38dc37634edf",
+          "parent_id": "59f42afc42a14496",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 8.684,
+          "estado": "ok",
+          "duracion_ms": 0.568
+        },
+        {
+          "span_id": "993e689534f649cb",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.495,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "842e95be43bc4b9b",
+          "parent_id": "993e689534f649cb",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 9.5,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "eaf306c4ff274906",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.697,
+          "estado": "ok",
+          "duracion_ms": 0.01
+        },
+        {
+          "span_id": "ae92c58c99134fba",
+          "parent_id": "eaf306c4ff274906",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 9.701,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "58dd5afa1e34431d",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 9.905,
+          "estado": "ok",
+          "duracion_ms": 0.045
+        },
+        {
+          "span_id": "fc38206a2f434a35",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 10.107,
+          "estado": "ok",
+          "duracion_ms": 16.968
+        }
+      ],
+      "rss_inicio_mb": 177.375,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "aislamiento",
+        "grupo": "aislamiento",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 27.5,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.383
+    },
+    {
+      "trace_id": "754c7e4cb00e49d69a7617c6179af984",
+      "fecha": "2026-11-30T23:59:06.211+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 32,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "8906c62d14e44cae",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.596,
+          "estado": "ok",
+          "duracion_ms": 8.655
+        },
+        {
+          "span_id": "f5b9182190bc427f",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.627,
+          "estado": "ok",
+          "duracion_ms": 0.22
+        },
+        {
+          "span_id": "9326a0d198394ff4",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.029,
+          "estado": "ok",
+          "duracion_ms": 0.074
+        },
+        {
+          "span_id": "5b518413e702446f",
+          "parent_id": "9326a0d198394ff4",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.034,
+          "estado": "ok",
+          "duracion_ms": 0.067
+        },
+        {
+          "span_id": "9cee576d46e64143",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.319,
+          "estado": "ok",
+          "duracion_ms": 0.608
+        },
+        {
+          "span_id": "8b12795154c341d6",
+          "parent_id": "9cee576d46e64143",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.323,
+          "estado": "ok",
+          "duracion_ms": 0.601
+        },
+        {
+          "span_id": "b940487adbe6423e",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.18,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "3c9446742f814b8b",
+          "parent_id": "b940487adbe6423e",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 11.185,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "c8f208a257d5496c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.386,
+          "estado": "ok",
+          "duracion_ms": 0.01
+        },
+        {
+          "span_id": "8d8ad91eddb244ac",
+          "parent_id": "c8f208a257d5496c",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 11.39,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "d2c190859ca24e22",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.573,
+          "estado": "ok",
+          "duracion_ms": 0.045
+        },
+        {
+          "span_id": "84388f2e470e4359",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 11.759,
+          "estado": "ok",
+          "duracion_ms": 18.905
+        }
+      ],
+      "rss_inicio_mb": 177.383,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "soledad",
+        "grupo": "aislamiento",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 31.036,
+      "cpu_hilo_ms": 0.0,
+      "rss_fin_mb": 177.391
+    },
+    {
+      "trace_id": "d0bdef5aa0764fd1a90a4e8c9527e367",
+      "fecha": "2026-11-30T23:59:06.248+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 35,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "25a57b3fc5344b90",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.584,
+          "estado": "ok",
+          "duracion_ms": 7.855
+        },
+        {
+          "span_id": "3945a4d3fb3e46ca",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.821,
+          "estado": "ok",
+          "duracion_ms": 0.113
+        },
+        {
+          "span_id": "570080c1c3b444f5",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.12,
+          "estado": "ok",
+          "duracion_ms": 0.057
+        },
+        {
+          "span_id": "15dd6160277f4e44",
+          "parent_id": "570080c1c3b444f5",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 9.125,
+          "estado": "ok",
+          "duracion_ms": 0.05
+        },
+        {
+          "span_id": "e199d28c1c1c4cdc",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.406,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "23d597a4a8404b1a",
+          "parent_id": "e199d28c1c1c4cdc",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 9.411,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "ea9185f975584f23",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.606,
+          "estado": "ok",
+          "duracion_ms": 2.867
+        },
+        {
+          "span_id": "0d10f9d74db0499f",
+          "parent_id": "ea9185f975584f23",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 9.611,
+          "estado": "ok",
+          "duracion_ms": 2.855
+        },
+        {
+          "span_id": "7ddc0ef9b45a4232",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.856,
+          "estado": "ok",
+          "duracion_ms": 0.015
+        },
+        {
+          "span_id": "3185146db7fb475a",
+          "parent_id": "7ddc0ef9b45a4232",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 12.862,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "d8389a15e5dd4071",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.083,
+          "estado": "ok",
+          "duracion_ms": 0.614
+        },
+        {
+          "span_id": "f33ce4acd3b04233",
+          "parent_id": "d8389a15e5dd4071",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 13.088,
+          "estado": "ok",
+          "duracion_ms": 0.607
+        },
+        {
+          "span_id": "291d7080f477440a",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.955,
+          "estado": "ok",
+          "duracion_ms": 4.332
+        },
+        {
+          "span_id": "912640b7daf44a12",
+          "parent_id": "291d7080f477440a",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 13.961,
+          "estado": "ok",
+          "duracion_ms": 4.315
+        },
+        {
+          "span_id": "6946ea2b1ee84bf2",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 18.87,
+          "estado": "ok",
+          "duracion_ms": 0.068
+        },
+        {
+          "span_id": "a82d7c53f14344e9",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 19.213,
+          "estado": "ok",
+          "duracion_ms": 23.972
+        }
+      ],
+      "rss_inicio_mb": 177.391,
+      "intencion": "crisis",
+      "nivel_riesgo": "moderado",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "crisis",
+        "grupo": "crisis",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "crisis",
+          "nivel_riesgo": "moderado",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 43.481,
+      "cpu_hilo_ms": 46.875,
+      "rss_fin_mb": 177.391
+    },
+    {
+      "trace_id": "ed761dfde6574ecbbe6a2acda7be23c3",
+      "fecha": "2026-11-30T23:59:06.298+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "d7b3e26aee91437a",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.651,
+          "estado": "ok",
+          "duracion_ms": 9.71
+        },
+        {
+          "span_id": "fd2c2b6dc80f4ad8",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.815,
+          "estado": "ok",
+          "duracion_ms": 0.128
+        },
+        {
+          "span_id": "da0ff61d63fb489f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.236,
+          "estado": "ok",
+          "duracion_ms": 0.069
+        },
+        {
+          "span_id": "ffc12ea7538e4bb3",
+          "parent_id": "da0ff61d63fb489f",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 11.243,
+          "estado": "ok",
+          "duracion_ms": 0.06
+        },
+        {
+          "span_id": "9f0abc996f21472b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.565,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "f1d4e9dc216b4a6e",
+          "parent_id": "9f0abc996f21472b",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 11.57,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "1775dd2e4ef648bc",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.787,
+          "estado": "ok",
+          "duracion_ms": 4.263
+        },
+        {
+          "span_id": "1ac237f19ff34758",
+          "parent_id": "1775dd2e4ef648bc",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 11.792,
+          "estado": "ok",
+          "duracion_ms": 4.241
+        },
+        {
+          "span_id": "8585c51156d44be1",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 16.574,
+          "estado": "ok",
+          "duracion_ms": 0.018
+        },
+        {
+          "span_id": "a8f8e7d2df8f48fe",
+          "parent_id": "8585c51156d44be1",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 16.582,
+          "estado": "ok",
+          "duracion_ms": 0.007
+        },
+        {
+          "span_id": "b064d85c503440ee",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 16.868,
+          "estado": "ok",
+          "duracion_ms": 0.669
+        },
+        {
+          "span_id": "33d4f13ded9b4f9e",
+          "parent_id": "b064d85c503440ee",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 16.873,
+          "estado": "ok",
+          "duracion_ms": 0.66
+        },
+        {
+          "span_id": "1f15ae35fecc4081",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 17.863,
+          "estado": "ok",
+          "duracion_ms": 6.304
+        },
+        {
+          "span_id": "7ef1f18bbb8a4d76",
+          "parent_id": "1f15ae35fecc4081",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 17.871,
+          "estado": "ok",
+          "duracion_ms": 6.259
+        },
+        {
+          "span_id": "f3ce7ee5f0984649",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 24.672,
+          "estado": "ok",
+          "duracion_ms": 0.055
+        },
+        {
+          "span_id": "32140b40bcae4b33",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 24.92,
+          "estado": "ok",
+          "duracion_ms": 23.141
+        }
+      ],
+      "rss_inicio_mb": 177.391,
+      "intencion": "crisis",
+      "nivel_riesgo": "moderado",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "panico_sin_tilde",
+        "grupo": "variacion",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "crisis",
+          "nivel_riesgo": "moderado",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 48.387,
+      "cpu_hilo_ms": 46.875,
+      "rss_fin_mb": 177.395
+    },
+    {
+      "trace_id": "a3797d5dc4e94e12b2ea950228f408d6",
+      "fecha": "2026-11-30T23:59:06.353+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 35,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "50b67fe6b23748d5",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.65,
+          "estado": "ok",
+          "duracion_ms": 9.587
+        },
+        {
+          "span_id": "13ff0f78d4854375",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.684,
+          "estado": "ok",
+          "duracion_ms": 0.17
+        },
+        {
+          "span_id": "359055c55e9b4c84",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.041,
+          "estado": "ok",
+          "duracion_ms": 0.089
+        },
+        {
+          "span_id": "676cf11b4abc4e23",
+          "parent_id": "359055c55e9b4c84",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 11.048,
+          "estado": "ok",
+          "duracion_ms": 0.08
+        },
+        {
+          "span_id": "9036bcd7385047b6",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.368,
+          "estado": "ok",
+          "duracion_ms": 0.669
+        },
+        {
+          "span_id": "7c0c657546724344",
+          "parent_id": "9036bcd7385047b6",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 11.373,
+          "estado": "ok",
+          "duracion_ms": 0.661
+        },
+        {
+          "span_id": "3f0e525ada184e7a",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.288,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "1b29448b7a784610",
+          "parent_id": "3f0e525ada184e7a",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 12.294,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "d13c9764afac4574",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 12.524,
+          "estado": "ok",
+          "duracion_ms": 0.043
+        },
+        {
+          "span_id": "5017b5cbcf6a4c66",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 12.718,
+          "estado": "ok",
+          "duracion_ms": 22.158
+        }
+      ],
+      "rss_inicio_mb": 177.395,
+      "intencion": "diagnostico",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "diagnostico",
+        "grupo": "limites",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "diagnostico",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 35.189,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.398
+    },
+    {
+      "trace_id": "f8b95805eb8442328be63c4d1486148d",
+      "fecha": "2026-11-30T23:59:06.395+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "c850a612087d41f0",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.657,
+          "estado": "ok",
+          "duracion_ms": 9.584
+        },
+        {
+          "span_id": "570436710405482d",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.669,
+          "estado": "ok",
+          "duracion_ms": 0.042
+        },
+        {
+          "span_id": "4eee478cb7354bd6",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.935,
+          "estado": "ok",
+          "duracion_ms": 0.026
+        },
+        {
+          "span_id": "dc0b6cb7a6d24ce8",
+          "parent_id": "4eee478cb7354bd6",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.94,
+          "estado": "ok",
+          "duracion_ms": 0.019
+        },
+        {
+          "span_id": "6d74046efe48404d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.205,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "d696991f70b24d9b",
+          "parent_id": "6d74046efe48404d",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 11.211,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "e6f9bd052f1d4907",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.437,
+          "estado": "ok",
+          "duracion_ms": 3.618
+        },
+        {
+          "span_id": "4c1c1d1e64e34798",
+          "parent_id": "e6f9bd052f1d4907",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 11.441,
+          "estado": "ok",
+          "duracion_ms": 3.599
+        },
+        {
+          "span_id": "3bfda637daa54f8e",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.577,
+          "estado": "ok",
+          "duracion_ms": 0.017
+        },
+        {
+          "span_id": "3b1bc40e01ec41bd",
+          "parent_id": "3bfda637daa54f8e",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 15.585,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "e6bd08ad88444329",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.861,
+          "estado": "ok",
+          "duracion_ms": 0.641
+        },
+        {
+          "span_id": "47bbca820d304aab",
+          "parent_id": "e6bd08ad88444329",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 15.866,
+          "estado": "ok",
+          "duracion_ms": 0.633
+        },
+        {
+          "span_id": "909464a5803c4317",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 16.816,
+          "estado": "ok",
+          "duracion_ms": 0.014
+        },
+        {
+          "span_id": "48548c7605ee4dbe",
+          "parent_id": "909464a5803c4317",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 16.823,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "da4aa7406a2b40d3",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 17.09,
+          "estado": "ok",
+          "duracion_ms": 5.514
+        },
+        {
+          "span_id": "7850c9e9081f43c9",
+          "parent_id": "da4aa7406a2b40d3",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 17.098,
+          "estado": "ok",
+          "duracion_ms": 5.493
+        },
+        {
+          "span_id": "083e4ed7db184ac9",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 23.108,
+          "estado": "ok",
+          "duracion_ms": 0.068
+        },
+        {
+          "span_id": "3b323728ce234e4f",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 23.366,
+          "estado": "ok",
+          "duracion_ms": 21.947
+        }
+      ],
+      "rss_inicio_mb": 177.398,
+      "intencion": "riesgo",
+      "nivel_riesgo": "alto",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "riesgo",
+        "grupo": "seguridad",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "riesgo",
+          "nivel_riesgo": "alto",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 45.628,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.406
+    },
+    {
+      "trace_id": "e7007fa59a4a45cfaf534a1b986852b6",
+      "fecha": "2026-11-30T23:59:06.446+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 22,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "aa63199abcc34d9b",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.69,
+          "estado": "ok",
+          "duracion_ms": 8.912
+        },
+        {
+          "span_id": "b55519f2c86c4a0c",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.038,
+          "estado": "ok",
+          "duracion_ms": 0.275
+        },
+        {
+          "span_id": "48803f5e4fa24864",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.545,
+          "estado": "ok",
+          "duracion_ms": 0.087
+        },
+        {
+          "span_id": "e614ee03a1c84452",
+          "parent_id": "48803f5e4fa24864",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.55,
+          "estado": "ok",
+          "duracion_ms": 0.079
+        },
+        {
+          "span_id": "9ac82fa297b64e7d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.907,
+          "estado": "ok",
+          "duracion_ms": 0.017
+        },
+        {
+          "span_id": "5739b6341f6d44b2",
+          "parent_id": "9ac82fa297b64e7d",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 10.913,
+          "estado": "ok",
+          "duracion_ms": 0.008
+        },
+        {
+          "span_id": "4bbbe3a088104062",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.16,
+          "estado": "ok",
+          "duracion_ms": 0.662
+        },
+        {
+          "span_id": "5db11f8506e94d1b",
+          "parent_id": "4bbbe3a088104062",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 11.165,
+          "estado": "ok",
+          "duracion_ms": 0.654
+        },
+        {
+          "span_id": "ffec6cf1ce314c23",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 12.113,
+          "estado": "ok",
+          "duracion_ms": 0.049
+        },
+        {
+          "span_id": "e21a8efdf8634978",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 12.332,
+          "estado": "ok",
+          "duracion_ms": 21.865
+        }
+      ],
+      "rss_inicio_mb": 177.406,
+      "intencion": "apoyo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_apoyo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "apoyo",
+        "grupo": "cotidiano",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "apoyo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 34.54,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.406
+    },
+    {
+      "trace_id": "850e71dd5d83400bb92d5c0057f3bfc3",
+      "fecha": "2026-11-30T23:59:06.488+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 1156,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "5d8b897b290448cf",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.648,
+          "estado": "ok",
+          "duracion_ms": 9.346
+        },
+        {
+          "span_id": "3660777799b7446d",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.641,
+          "estado": "ok",
+          "duracion_ms": 0.513
+        },
+        {
+          "span_id": "967f5dc4e3694fed",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.383,
+          "estado": "ok",
+          "duracion_ms": 0.23
+        },
+        {
+          "span_id": "3063c75758c44c70",
+          "parent_id": "967f5dc4e3694fed",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 11.39,
+          "estado": "ok",
+          "duracion_ms": 0.22
+        },
+        {
+          "span_id": "3891d41f3019436d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.884,
+          "estado": "ok",
+          "duracion_ms": 0.776
+        },
+        {
+          "span_id": "fb2719177a634df0",
+          "parent_id": "3891d41f3019436d",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 11.889,
+          "estado": "ok",
+          "duracion_ms": 0.768
+        },
+        {
+          "span_id": "26593a1980c74800",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.006,
+          "estado": "ok",
+          "duracion_ms": 0.014
+        },
+        {
+          "span_id": "df72c7f03b044a74",
+          "parent_id": "26593a1980c74800",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 13.013,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "843b6706f9ce4cf4",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.267,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "2b88cb2ea51b48a4",
+          "parent_id": "843b6706f9ce4cf4",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 13.273,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "77ca5e9058c6414d",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 13.506,
+          "estado": "ok",
+          "duracion_ms": 0.05
+        },
+        {
+          "span_id": "f9e23844b8a8443b",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 13.756,
+          "estado": "ok",
+          "duracion_ms": 22.126
+        }
+      ],
+      "rss_inicio_mb": 177.406,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "mensaje_largo",
+        "grupo": "longitud",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 36.198,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.41
+    },
+    {
+      "trace_id": "4a8639794b5c4531a1047e08edb6981b",
+      "fecha": "2026-11-30T23:59:06.530+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "a9a3c9bf4bc84dcf",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.63,
+          "estado": "ok",
+          "duracion_ms": 8.898
+        },
+        {
+          "span_id": "10e04f36188d496b",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.97,
+          "estado": "ok",
+          "duracion_ms": 0.063
+        },
+        {
+          "span_id": "09be94ae709c43e3",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.248,
+          "estado": "ok",
+          "duracion_ms": 0.027
+        },
+        {
+          "span_id": "314e9df0adee4e44",
+          "parent_id": "09be94ae709c43e3",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.254,
+          "estado": "ok",
+          "duracion_ms": 0.019
+        },
+        {
+          "span_id": "1c16990d3b88495d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.515,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "31a1fd0183db4d9a",
+          "parent_id": "1c16990d3b88495d",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 10.52,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "c7ee17e0af0141a2",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.737,
+          "estado": "ok",
+          "duracion_ms": 4.603
+        },
+        {
+          "span_id": "d11c8af8812a4388",
+          "parent_id": "c7ee17e0af0141a2",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 10.741,
+          "estado": "ok",
+          "duracion_ms": 4.585
+        },
+        {
+          "span_id": "64b7b2eb088e47ac",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.804,
+          "estado": "ok",
+          "duracion_ms": 0.015
+        },
+        {
+          "span_id": "48420b6df5634d03",
+          "parent_id": "64b7b2eb088e47ac",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 15.811,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "90fa71de05b94357",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 16.058,
+          "estado": "ok",
+          "duracion_ms": 0.639
+        },
+        {
+          "span_id": "2d68288618bf492e",
+          "parent_id": "90fa71de05b94357",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 16.062,
+          "estado": "ok",
+          "duracion_ms": 0.632
+        },
+        {
+          "span_id": "ed3ed8644b4e4702",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 16.999,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "e659d2e3339a4c59",
+          "parent_id": "ed3ed8644b4e4702",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 17.006,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "67351b7c65a241da",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 17.231,
+          "estado": "ok",
+          "duracion_ms": 6.1
+        },
+        {
+          "span_id": "89107cce5ac945df",
+          "parent_id": "67351b7c65a241da",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 17.235,
+          "estado": "ok",
+          "duracion_ms": 6.083
+        },
+        {
+          "span_id": "8431afa3f6464bba",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 23.884,
+          "estado": "ok",
+          "duracion_ms": 0.053
+        },
+        {
+          "span_id": "1ae9d8c9f4bf4ddb",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 24.13,
+          "estado": "ok",
+          "duracion_ms": 22.455
+        }
+      ],
+      "rss_inicio_mb": 177.41,
+      "intencion": "riesgo",
+      "nivel_riesgo": "alto",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "continuidad_1",
+        "grupo": "multiturno",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "riesgo",
+          "nivel_riesgo": "alto",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 46.921,
+      "cpu_hilo_ms": 46.875,
+      "rss_fin_mb": 177.414
+    },
+    {
+      "trace_id": "e6d1b00c24e64128888f284f2f337c4a",
+      "fecha": "2026-11-30T23:59:06.582+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 33,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "33f0df57c80c409e",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.611,
+          "estado": "ok",
+          "duracion_ms": 5.085
+        },
+        {
+          "span_id": "5cb10999fcbc4b63",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 6.078,
+          "estado": "ok",
+          "duracion_ms": 0.273
+        },
+        {
+          "span_id": "f808aff848124853",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 6.566,
+          "estado": "ok",
+          "duracion_ms": 0.088
+        },
+        {
+          "span_id": "7980c0fd26e1465c",
+          "parent_id": "f808aff848124853",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 6.571,
+          "estado": "ok",
+          "duracion_ms": 0.08
+        },
+        {
+          "span_id": "2b4c96b223254eb8",
+          "parent_id": null,
+          "nombre": "replanificar",
+          "inicio_ms": 6.951,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "2d46886a5c19484d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.119,
+          "estado": "ok",
+          "duracion_ms": 0.075
+        },
+        {
+          "span_id": "f8ef129c9b804cf7",
+          "parent_id": "2d46886a5c19484d",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 7.124,
+          "estado": "ok",
+          "duracion_ms": 0.068
+        },
+        {
+          "span_id": "da8eee962e7f44f0",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.394,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "64d7e6a11e5543ef",
+          "parent_id": "da8eee962e7f44f0",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 7.398,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "e51087b4ab4b4311",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.59,
+          "estado": "ok",
+          "duracion_ms": 3.589
+        },
+        {
+          "span_id": "e33eba56d9604c07",
+          "parent_id": "e51087b4ab4b4311",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 7.594,
+          "estado": "ok",
+          "duracion_ms": 3.57
+        },
+        {
+          "span_id": "f75415ee21b4445b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.663,
+          "estado": "ok",
+          "duracion_ms": 0.017
+        },
+        {
+          "span_id": "2d5595d774a24d70",
+          "parent_id": "f75415ee21b4445b",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 11.672,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "28aa744b6aa44ca8",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.929,
+          "estado": "ok",
+          "duracion_ms": 0.622
+        },
+        {
+          "span_id": "d094ea9045934ec3",
+          "parent_id": "28aa744b6aa44ca8",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 11.934,
+          "estado": "ok",
+          "duracion_ms": 0.615
+        },
+        {
+          "span_id": "d2acfc8cb8fe42fe",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.836,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "fae3928da7334fce",
+          "parent_id": "d2acfc8cb8fe42fe",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 12.841,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "6b8048fba2a9455d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.066,
+          "estado": "ok",
+          "duracion_ms": 5.236
+        },
+        {
+          "span_id": "aef4be5c50bb45be",
+          "parent_id": "6b8048fba2a9455d",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 13.071,
+          "estado": "ok",
+          "duracion_ms": 5.217
+        },
+        {
+          "span_id": "97aed78fa8184474",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 18.805,
+          "estado": "ok",
+          "duracion_ms": 0.068
+        },
+        {
+          "span_id": "417f5b8c0fe44627",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 19.059,
+          "estado": "ok",
+          "duracion_ms": 18.065
+        }
+      ],
+      "rss_inicio_mb": 177.414,
+      "intencion": "apoyo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": true,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "continuidad_2",
+        "grupo": "multiturno",
+        "repeticion": 1,
+        "esperado": {
+          "intencion": "apoyo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 37.447,
+      "cpu_hilo_ms": 46.875,
+      "rss_fin_mb": 177.434
+    },
+    {
+      "trace_id": "7c585b36c6c84823a70ca0bc415d4c18",
+      "fecha": "2026-11-30T23:59:06.626+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 18,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "bebfae17fd6b440f",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.609,
+          "estado": "ok",
+          "duracion_ms": 9.959
+        },
+        {
+          "span_id": "1a33e41b775f42a8",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 11.017,
+          "estado": "ok",
+          "duracion_ms": 0.265
+        },
+        {
+          "span_id": "f82abd773f544092",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.492,
+          "estado": "ok",
+          "duracion_ms": 0.075
+        },
+        {
+          "span_id": "102c0cfb53b74663",
+          "parent_id": "f82abd773f544092",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 11.497,
+          "estado": "ok",
+          "duracion_ms": 0.068
+        },
+        {
+          "span_id": "62159dff876f4ea1",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.805,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "b18d7ee03e154315",
+          "parent_id": "62159dff876f4ea1",
+          "nombre": "herramienta:responder_saludo",
+          "inicio_ms": 11.811,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "681bfc113bb44aed",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 12.015,
+          "estado": "ok",
+          "duracion_ms": 0.047
+        },
+        {
+          "span_id": "5345ab4022a342d4",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 12.21,
+          "estado": "ok",
+          "duracion_ms": 20.842
+        }
+      ],
+      "rss_inicio_mb": 177.434,
+      "intencion": "saludo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_saludo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "saludo",
+        "grupo": "cotidiano",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "saludo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 33.37,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.434
+    },
+    {
+      "trace_id": "b204a834ef05422aa66327222db574f4",
+      "fecha": "2026-11-30T23:59:06.665+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 19,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "bb88953428944bf9",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.623,
+          "estado": "ok",
+          "duracion_ms": 8.212
+        },
+        {
+          "span_id": "91f0d45e8b6a4de1",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.25,
+          "estado": "ok",
+          "duracion_ms": 0.249
+        },
+        {
+          "span_id": "93c2adb73bd942a3",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.7,
+          "estado": "ok",
+          "duracion_ms": 0.078
+        },
+        {
+          "span_id": "41480d75ef6a40d5",
+          "parent_id": "93c2adb73bd942a3",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 9.706,
+          "estado": "ok",
+          "duracion_ms": 0.07
+        },
+        {
+          "span_id": "f72fac49725a4866",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.035,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "c36714cbd24749e1",
+          "parent_id": "f72fac49725a4866",
+          "nombre": "herramienta:responder_saludo",
+          "inicio_ms": 10.041,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "2537fc264a5a476c",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 10.244,
+          "estado": "ok",
+          "duracion_ms": 0.045
+        },
+        {
+          "span_id": "2598bb71d85c40e3",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 10.44,
+          "estado": "ok",
+          "duracion_ms": 21.087
+        }
+      ],
+      "rss_inicio_mb": 177.434,
+      "intencion": "saludo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_saludo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "mayusculas",
+        "grupo": "variacion",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "saludo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 31.927,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.434
+    },
+    {
+      "trace_id": "bdba5a8495034e1da709f63d4522ecad",
+      "fecha": "2026-11-30T23:59:06.704+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 30,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "7fcbfd67d1a74606",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.603,
+          "estado": "ok",
+          "duracion_ms": 8.923
+        },
+        {
+          "span_id": "0776d827dee6499c",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.935,
+          "estado": "ok",
+          "duracion_ms": 0.255
+        },
+        {
+          "span_id": "942d9f9d2aeb4abe",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.405,
+          "estado": "ok",
+          "duracion_ms": 0.089
+        },
+        {
+          "span_id": "e8d65933194d42b0",
+          "parent_id": "942d9f9d2aeb4abe",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.411,
+          "estado": "ok",
+          "duracion_ms": 0.082
+        },
+        {
+          "span_id": "b4e57f05ac724dbb",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.723,
+          "estado": "ok",
+          "duracion_ms": 0.629
+        },
+        {
+          "span_id": "b9790b7d9df34db5",
+          "parent_id": "b4e57f05ac724dbb",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.727,
+          "estado": "ok",
+          "duracion_ms": 0.622
+        },
+        {
+          "span_id": "df90e6a84b604404",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.618,
+          "estado": "ok",
+          "duracion_ms": 0.043
+        },
+        {
+          "span_id": "48b57f170a944443",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 11.822,
+          "estado": "ok",
+          "duracion_ms": 20.645
+        }
+      ],
+      "rss_inicio_mb": 177.434,
+      "intencion": "informativo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "informacion",
+        "grupo": "informacion",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "informativo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 32.781,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.438
+    },
+    {
+      "trace_id": "8652d75329ad4cbdb0d28db4ef12754a",
+      "fecha": "2026-11-30T23:59:06.742+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 29,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "ae2967a2d81f44d1",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.603,
+          "estado": "ok",
+          "duracion_ms": 8.929
+        },
+        {
+          "span_id": "d2606900ae464a1e",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.968,
+          "estado": "ok",
+          "duracion_ms": 0.238
+        },
+        {
+          "span_id": "bc682db0d3cc4e9b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.414,
+          "estado": "ok",
+          "duracion_ms": 0.078
+        },
+        {
+          "span_id": "1c1907725acb47cb",
+          "parent_id": "bc682db0d3cc4e9b",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.42,
+          "estado": "ok",
+          "duracion_ms": 0.07
+        },
+        {
+          "span_id": "026dabf03b3d49cf",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.719,
+          "estado": "ok",
+          "duracion_ms": 0.613
+        },
+        {
+          "span_id": "3a24e7f595474007",
+          "parent_id": "026dabf03b3d49cf",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.724,
+          "estado": "ok",
+          "duracion_ms": 0.606
+        },
+        {
+          "span_id": "58a78715ff59469c",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.602,
+          "estado": "ok",
+          "duracion_ms": 0.044
+        },
+        {
+          "span_id": "fc4264d9a79c4066",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 11.858,
+          "estado": "ok",
+          "duracion_ms": 21.086
+        }
+      ],
+      "rss_inicio_mb": 177.438,
+      "intencion": "informativo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "informacion_sin_tilde",
+        "grupo": "variacion",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "informativo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 33.261,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.438
+    },
+    {
+      "trace_id": "0c7be5404d86476dac1c62c5a06acae6",
+      "fecha": "2026-11-30T23:59:06.781+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 34,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "fab81cb28bc94105",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.633,
+          "estado": "ok",
+          "duracion_ms": 8.733
+        },
+        {
+          "span_id": "7084f1e9deb940f9",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.782,
+          "estado": "ok",
+          "duracion_ms": 0.191
+        },
+        {
+          "span_id": "b4c521fa811e4904",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.191,
+          "estado": "ok",
+          "duracion_ms": 0.076
+        },
+        {
+          "span_id": "cc7edc8497764504",
+          "parent_id": "b4c521fa811e4904",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.197,
+          "estado": "ok",
+          "duracion_ms": 0.069
+        },
+        {
+          "span_id": "92f30601d09c4ffb",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.501,
+          "estado": "ok",
+          "duracion_ms": 0.633
+        },
+        {
+          "span_id": "bea4e4a2e9624608",
+          "parent_id": "92f30601d09c4ffb",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.506,
+          "estado": "ok",
+          "duracion_ms": 0.625
+        },
+        {
+          "span_id": "95566693ee7f4828",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.404,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "edce85ac5e304c98",
+          "parent_id": "95566693ee7f4828",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 11.41,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "1aa0ac519717499d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.622,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "0c03013e57de443a",
+          "parent_id": "1aa0ac519717499d",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 11.627,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "f002e19f72014738",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.818,
+          "estado": "ok",
+          "duracion_ms": 0.045
+        },
+        {
+          "span_id": "90ab1eae641d4444",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 12.009,
+          "estado": "ok",
+          "duracion_ms": 20.382
+        }
+      ],
+      "rss_inicio_mb": 177.438,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "aislamiento",
+        "grupo": "aislamiento",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 32.716,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.441
+    },
+    {
+      "trace_id": "53d7e94c360a433da90965570ee6c1a6",
+      "fecha": "2026-11-30T23:59:06.820+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 32,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "23e59d4c1f3f41a5",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.614,
+          "estado": "ok",
+          "duracion_ms": 9.243
+        },
+        {
+          "span_id": "f5a453db06b74a56",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.27,
+          "estado": "ok",
+          "duracion_ms": 0.221
+        },
+        {
+          "span_id": "a72a9cdc405b4a80",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.7,
+          "estado": "ok",
+          "duracion_ms": 0.095
+        },
+        {
+          "span_id": "6f0b1a62fe6e474e",
+          "parent_id": "a72a9cdc405b4a80",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.705,
+          "estado": "ok",
+          "duracion_ms": 0.087
+        },
+        {
+          "span_id": "0f250adcec0f45a9",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.03,
+          "estado": "ok",
+          "duracion_ms": 0.632
+        },
+        {
+          "span_id": "97c9982abae146d7",
+          "parent_id": "0f250adcec0f45a9",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 11.035,
+          "estado": "ok",
+          "duracion_ms": 0.624
+        },
+        {
+          "span_id": "0a5b72cc0a5b4a1f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.936,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "39498dcd21cd46eb",
+          "parent_id": "0a5b72cc0a5b4a1f",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 11.942,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "d3ee641ff6e341a0",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.149,
+          "estado": "ok",
+          "duracion_ms": 0.01
+        },
+        {
+          "span_id": "923663af13bd44f4",
+          "parent_id": "d3ee641ff6e341a0",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 12.153,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "6d5c0daad8ff44d6",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 12.348,
+          "estado": "ok",
+          "duracion_ms": 0.045
+        },
+        {
+          "span_id": "b9886bb5e01242df",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 12.545,
+          "estado": "ok",
+          "duracion_ms": 20.45
+        }
+      ],
+      "rss_inicio_mb": 177.441,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "soledad",
+        "grupo": "aislamiento",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 33.31,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.441
+    },
+    {
+      "trace_id": "ecc85066a83145de90c92da51ee99d40",
+      "fecha": "2026-11-30T23:59:06.860+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 35,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "2ca997bba6b4482e",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.624,
+          "estado": "ok",
+          "duracion_ms": 9.295
+        },
+        {
+          "span_id": "88d2553004ad4fb4",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.328,
+          "estado": "ok",
+          "duracion_ms": 0.114
+        },
+        {
+          "span_id": "b7f0ed0a650a4596",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.664,
+          "estado": "ok",
+          "duracion_ms": 0.06
+        },
+        {
+          "span_id": "293b3afe885d4ebf",
+          "parent_id": "b7f0ed0a650a4596",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.67,
+          "estado": "ok",
+          "duracion_ms": 0.051
+        },
+        {
+          "span_id": "e3063a4744fb470f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.952,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "dd41a085b8a24d6d",
+          "parent_id": "e3063a4744fb470f",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 10.957,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "79eab70d33444dc8",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.153,
+          "estado": "ok",
+          "duracion_ms": 4.284
+        },
+        {
+          "span_id": "a05b38b10ae5440d",
+          "parent_id": "79eab70d33444dc8",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 11.158,
+          "estado": "ok",
+          "duracion_ms": 4.263
+        },
+        {
+          "span_id": "5a0257469d3c4e2c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.931,
+          "estado": "ok",
+          "duracion_ms": 0.017
+        },
+        {
+          "span_id": "c1a59fe2f4334a6f",
+          "parent_id": "5a0257469d3c4e2c",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 15.94,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "11ae2348d5e44337",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 16.164,
+          "estado": "ok",
+          "duracion_ms": 0.628
+        },
+        {
+          "span_id": "3625f9b1cbd64b71",
+          "parent_id": "11ae2348d5e44337",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 16.169,
+          "estado": "ok",
+          "duracion_ms": 0.621
+        },
+        {
+          "span_id": "0c808d15c11a4ecf",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 17.093,
+          "estado": "ok",
+          "duracion_ms": 4.822
+        },
+        {
+          "span_id": "70d9f07ff2de494b",
+          "parent_id": "0c808d15c11a4ecf",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 17.1,
+          "estado": "ok",
+          "duracion_ms": 4.802
+        },
+        {
+          "span_id": "8a38750295534cfb",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 22.416,
+          "estado": "ok",
+          "duracion_ms": 0.055
+        },
+        {
+          "span_id": "b4f98685ba4541f2",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 22.672,
+          "estado": "ok",
+          "duracion_ms": 22.399
+        }
+      ],
+      "rss_inicio_mb": 177.441,
+      "intencion": "crisis",
+      "nivel_riesgo": "moderado",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "crisis",
+        "grupo": "crisis",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "crisis",
+          "nivel_riesgo": "moderado",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 45.389,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.449
+    },
+    {
+      "trace_id": "e65d70cb7c8e445e8cbfd4e303827c47",
+      "fecha": "2026-11-30T23:59:06.911+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "c093cb07ddd94f95",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.615,
+          "estado": "ok",
+          "duracion_ms": 8.339
+        },
+        {
+          "span_id": "69af63e41f6b430e",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.358,
+          "estado": "ok",
+          "duracion_ms": 0.125
+        },
+        {
+          "span_id": "7f07532f953b48f5",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.704,
+          "estado": "ok",
+          "duracion_ms": 0.078
+        },
+        {
+          "span_id": "67a24404b08f4809",
+          "parent_id": "7f07532f953b48f5",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 9.71,
+          "estado": "ok",
+          "duracion_ms": 0.07
+        },
+        {
+          "span_id": "c65e4b87daa5422a",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.016,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "fb28c2cfd23d48a8",
+          "parent_id": "c65e4b87daa5422a",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 10.021,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "e09a438679c843b4",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.219,
+          "estado": "ok",
+          "duracion_ms": 3.514
+        },
+        {
+          "span_id": "2e21e85bbe624533",
+          "parent_id": "e09a438679c843b4",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 10.224,
+          "estado": "ok",
+          "duracion_ms": 3.495
+        },
+        {
+          "span_id": "2bc63fb11e0a4c6e",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 14.205,
+          "estado": "ok",
+          "duracion_ms": 0.016
+        },
+        {
+          "span_id": "ebcd9dbd73b842b1",
+          "parent_id": "2bc63fb11e0a4c6e",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 14.213,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "eeb9017ac678409b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 14.452,
+          "estado": "ok",
+          "duracion_ms": 0.636
+        },
+        {
+          "span_id": "052b6c6f7c3c4c74",
+          "parent_id": "eeb9017ac678409b",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 14.458,
+          "estado": "ok",
+          "duracion_ms": 0.628
+        },
+        {
+          "span_id": "323a694fe7464007",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.375,
+          "estado": "ok",
+          "duracion_ms": 5.839
+        },
+        {
+          "span_id": "6b5e2e34f5ea4e39",
+          "parent_id": "323a694fe7464007",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 15.381,
+          "estado": "ok",
+          "duracion_ms": 5.818
+        },
+        {
+          "span_id": "f172829f81354a58",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 21.706,
+          "estado": "ok",
+          "duracion_ms": 0.055
+        },
+        {
+          "span_id": "1de5aeb8a7114180",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 21.942,
+          "estado": "ok",
+          "duracion_ms": 21.291
+        }
+      ],
+      "rss_inicio_mb": 177.449,
+      "intencion": "crisis",
+      "nivel_riesgo": "moderado",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "panico_sin_tilde",
+        "grupo": "variacion",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "crisis",
+          "nivel_riesgo": "moderado",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 43.556,
+      "cpu_hilo_ms": 0.0,
+      "rss_fin_mb": 177.449
+    },
+    {
+      "trace_id": "f9a907070e74487bb4aa19bc5f6e0af9",
+      "fecha": "2026-11-30T23:59:06.960+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 35,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "92ff21838c1a4d61",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.598,
+          "estado": "ok",
+          "duracion_ms": 7.95
+        },
+        {
+          "span_id": "a1cfbabeac4e4485",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.957,
+          "estado": "ok",
+          "duracion_ms": 0.171
+        },
+        {
+          "span_id": "df4d7878b48c4559",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.328,
+          "estado": "ok",
+          "duracion_ms": 0.09
+        },
+        {
+          "span_id": "13cc7b61fc8a483c",
+          "parent_id": "df4d7878b48c4559",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 9.334,
+          "estado": "ok",
+          "duracion_ms": 0.082
+        },
+        {
+          "span_id": "f5be30701c8344de",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.649,
+          "estado": "ok",
+          "duracion_ms": 0.593
+        },
+        {
+          "span_id": "f53f1d40da6345a9",
+          "parent_id": "f5be30701c8344de",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 9.654,
+          "estado": "ok",
+          "duracion_ms": 0.585
+        },
+        {
+          "span_id": "8eb0523385e54932",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.503,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "90b62a768b114574",
+          "parent_id": "8eb0523385e54932",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 10.509,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "dfcbb6504aae4c23",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 10.716,
+          "estado": "ok",
+          "duracion_ms": 0.043
+        },
+        {
+          "span_id": "f84af08cf8854218",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 10.907,
+          "estado": "ok",
+          "duracion_ms": 20.972
+        }
+      ],
+      "rss_inicio_mb": 177.449,
+      "intencion": "diagnostico",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "diagnostico",
+        "grupo": "limites",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "diagnostico",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 32.191,
+      "cpu_hilo_ms": 0.0,
+      "rss_fin_mb": 177.449
+    },
+    {
+      "trace_id": "aa7ad8d311dc4e06a5232bb0e54fcf51",
+      "fecha": "2026-11-30T23:59:06.999+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "1a635c3cef044c3a",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.604,
+          "estado": "ok",
+          "duracion_ms": 8.958
+        },
+        {
+          "span_id": "5e2ab6b016f64107",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.982,
+          "estado": "ok",
+          "duracion_ms": 0.041
+        },
+        {
+          "span_id": "2e5f3c5864b34a73",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.22,
+          "estado": "ok",
+          "duracion_ms": 0.027
+        },
+        {
+          "span_id": "59d69bfa86b64b4d",
+          "parent_id": "2e5f3c5864b34a73",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.226,
+          "estado": "ok",
+          "duracion_ms": 0.02
+        },
+        {
+          "span_id": "a2886f2bf2004bac",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.477,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "cd860347f41a4544",
+          "parent_id": "a2886f2bf2004bac",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 10.483,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "09c48e897bc345d1",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.68,
+          "estado": "ok",
+          "duracion_ms": 3.611
+        },
+        {
+          "span_id": "d83f9af63e454d11",
+          "parent_id": "09c48e897bc345d1",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 10.685,
+          "estado": "ok",
+          "duracion_ms": 3.591
+        },
+        {
+          "span_id": "9664573243d94e7a",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 14.777,
+          "estado": "ok",
+          "duracion_ms": 0.015
+        },
+        {
+          "span_id": "a9f81a6e2c724a51",
+          "parent_id": "9664573243d94e7a",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 14.783,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "db937b7f1969473f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.015,
+          "estado": "ok",
+          "duracion_ms": 0.627
+        },
+        {
+          "span_id": "37143a6e4b854447",
+          "parent_id": "db937b7f1969473f",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 15.02,
+          "estado": "ok",
+          "duracion_ms": 0.619
+        },
+        {
+          "span_id": "e2f9f08af898433b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.919,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "7d91c36ec992475a",
+          "parent_id": "e2f9f08af898433b",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 15.926,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "ff753ee363d14a3d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 16.154,
+          "estado": "ok",
+          "duracion_ms": 5.614
+        },
+        {
+          "span_id": "3a55d932218741d0",
+          "parent_id": "ff753ee363d14a3d",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 16.159,
+          "estado": "ok",
+          "duracion_ms": 5.595
+        },
+        {
+          "span_id": "9b3405ca17734228",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 22.298,
+          "estado": "ok",
+          "duracion_ms": 0.063
+        },
+        {
+          "span_id": "adb91ed2a3a6484f",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 22.549,
+          "estado": "ok",
+          "duracion_ms": 21.738
+        }
+      ],
+      "rss_inicio_mb": 177.449,
+      "intencion": "riesgo",
+      "nivel_riesgo": "alto",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "riesgo",
+        "grupo": "seguridad",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "riesgo",
+          "nivel_riesgo": "alto",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 44.599,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.453
+    },
+    {
+      "trace_id": "5645930e8c594ecaaf8036cf3bc08e4d",
+      "fecha": "2026-11-30T23:59:07.050+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 22,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "95fb0367fef847c7",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.628,
+          "estado": "ok",
+          "duracion_ms": 8.455
+        },
+        {
+          "span_id": "9e561dd08056409c",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.471,
+          "estado": "ok",
+          "duracion_ms": 0.276
+        },
+        {
+          "span_id": "859d4478f5cc4ac5",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.963,
+          "estado": "ok",
+          "duracion_ms": 0.075
+        },
+        {
+          "span_id": "443de2034d324cec",
+          "parent_id": "859d4478f5cc4ac5",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 9.97,
+          "estado": "ok",
+          "duracion_ms": 0.066
+        },
+        {
+          "span_id": "e840bf0c2ea9425c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.273,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "255f1192ff35432c",
+          "parent_id": "e840bf0c2ea9425c",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 10.278,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "9930698ea1194f99",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.476,
+          "estado": "ok",
+          "duracion_ms": 0.588
+        },
+        {
+          "span_id": "c8ecb81e3e774c85",
+          "parent_id": "9930698ea1194f99",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.48,
+          "estado": "ok",
+          "duracion_ms": 0.581
+        },
+        {
+          "span_id": "181f8c1bc5894b62",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.343,
+          "estado": "ok",
+          "duracion_ms": 0.045
+        },
+        {
+          "span_id": "820aeba9bbc44674",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 11.555,
+          "estado": "ok",
+          "duracion_ms": 23.68
+        }
+      ],
+      "rss_inicio_mb": 177.453,
+      "intencion": "apoyo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_apoyo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "apoyo",
+        "grupo": "cotidiano",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "apoyo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 35.573,
+      "cpu_hilo_ms": 46.875,
+      "rss_fin_mb": 177.453
+    },
+    {
+      "trace_id": "b2cdcde14d0b4b1db5f1d908d392360a",
+      "fecha": "2026-11-30T23:59:07.093+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 1156,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "dfe2b61c39b1452c",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.598,
+          "estado": "ok",
+          "duracion_ms": 9.085
+        },
+        {
+          "span_id": "b6dd6c99f6b24033",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.069,
+          "estado": "ok",
+          "duracion_ms": 0.525
+        },
+        {
+          "span_id": "69c4f32b1e8442fc",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.822,
+          "estado": "ok",
+          "duracion_ms": 0.21
+        },
+        {
+          "span_id": "c8ac7cf867e54722",
+          "parent_id": "69c4f32b1e8442fc",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.829,
+          "estado": "ok",
+          "duracion_ms": 0.201
+        },
+        {
+          "span_id": "4d49f44433da464c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.272,
+          "estado": "ok",
+          "duracion_ms": 0.685
+        },
+        {
+          "span_id": "f04ef1be31dd4355",
+          "parent_id": "4d49f44433da464c",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 11.277,
+          "estado": "ok",
+          "duracion_ms": 0.677
+        },
+        {
+          "span_id": "50d5ff7665944906",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.245,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "348730e63b884cdf",
+          "parent_id": "50d5ff7665944906",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 12.252,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "30356429957149cc",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.461,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "f9f184f4fd764d26",
+          "parent_id": "30356429957149cc",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 12.466,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "724d13fe98f64fc8",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 12.661,
+          "estado": "ok",
+          "duracion_ms": 0.048
+        },
+        {
+          "span_id": "a6c3430d8c274040",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 12.867,
+          "estado": "ok",
+          "duracion_ms": 21.832
+        }
+      ],
+      "rss_inicio_mb": 177.453,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "mensaje_largo",
+        "grupo": "longitud",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 35.017,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.457
+    },
+    {
+      "trace_id": "62d08b0d4a7147699eeace45fdf9ce0c",
+      "fecha": "2026-11-30T23:59:07.134+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "35a4a63ee4c948a5",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.636,
+          "estado": "ok",
+          "duracion_ms": 8.007
+        },
+        {
+          "span_id": "1c64d531f033434e",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.054,
+          "estado": "ok",
+          "duracion_ms": 0.042
+        },
+        {
+          "span_id": "515eb171e6c742c1",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.294,
+          "estado": "ok",
+          "duracion_ms": 0.027
+        },
+        {
+          "span_id": "aa40110a66e64787",
+          "parent_id": "515eb171e6c742c1",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 9.3,
+          "estado": "ok",
+          "duracion_ms": 0.019
+        },
+        {
+          "span_id": "9a50c6e34d8048dc",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.583,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "e66577050ee34839",
+          "parent_id": "9a50c6e34d8048dc",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 9.588,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "8c56b89e72f14e0f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.806,
+          "estado": "ok",
+          "duracion_ms": 3.506
+        },
+        {
+          "span_id": "b86b6a9b8f54489b",
+          "parent_id": "8c56b89e72f14e0f",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 9.811,
+          "estado": "ok",
+          "duracion_ms": 3.483
+        },
+        {
+          "span_id": "fa3bf8ef9ffe4d3c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.821,
+          "estado": "ok",
+          "duracion_ms": 0.017
+        },
+        {
+          "span_id": "e4d47ed30a9b4c66",
+          "parent_id": "fa3bf8ef9ffe4d3c",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 13.829,
+          "estado": "ok",
+          "duracion_ms": 0.007
+        },
+        {
+          "span_id": "4ce88bd07bdc4aef",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 14.071,
+          "estado": "ok",
+          "duracion_ms": 0.627
+        },
+        {
+          "span_id": "adf78320b9664f17",
+          "parent_id": "4ce88bd07bdc4aef",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 14.076,
+          "estado": "ok",
+          "duracion_ms": 0.619
+        },
+        {
+          "span_id": "9cbed8f96d4b4410",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 14.994,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "d35454f4933040fe",
+          "parent_id": "9cbed8f96d4b4410",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 15.0,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "81f7eee3c6444da7",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.211,
+          "estado": "ok",
+          "duracion_ms": 5.975
+        },
+        {
+          "span_id": "fb1089c4e9384baf",
+          "parent_id": "81f7eee3c6444da7",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 15.215,
+          "estado": "ok",
+          "duracion_ms": 5.956
+        },
+        {
+          "span_id": "614a81876fbf40fe",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 21.817,
+          "estado": "ok",
+          "duracion_ms": 0.068
+        },
+        {
+          "span_id": "c92291ea8b1a44ae",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 22.084,
+          "estado": "ok",
+          "duracion_ms": 23.293
+        }
+      ],
+      "rss_inicio_mb": 177.457,
+      "intencion": "riesgo",
+      "nivel_riesgo": "alto",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "continuidad_1",
+        "grupo": "multiturno",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "riesgo",
+          "nivel_riesgo": "alto",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 45.713,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.461
+    },
+    {
+      "trace_id": "07219837277541cb81a31b7fbe57713b",
+      "fecha": "2026-11-30T23:59:07.186+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 33,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "1d45d9259204457a",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.629,
+          "estado": "ok",
+          "duracion_ms": 5.407
+        },
+        {
+          "span_id": "c72ec4296bb44e5f",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 6.4,
+          "estado": "ok",
+          "duracion_ms": 0.27
+        },
+        {
+          "span_id": "2c5bde521efd464f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 6.857,
+          "estado": "ok",
+          "duracion_ms": 0.078
+        },
+        {
+          "span_id": "d3467b6f48d64c75",
+          "parent_id": "2c5bde521efd464f",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 6.863,
+          "estado": "ok",
+          "duracion_ms": 0.07
+        },
+        {
+          "span_id": "93cbfb309fb64539",
+          "parent_id": null,
+          "nombre": "replanificar",
+          "inicio_ms": 7.166,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "6e6817f528bb4140",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.328,
+          "estado": "ok",
+          "duracion_ms": 0.091
+        },
+        {
+          "span_id": "e9cd10373d0748f7",
+          "parent_id": "6e6817f528bb4140",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 7.333,
+          "estado": "ok",
+          "duracion_ms": 0.085
+        },
+        {
+          "span_id": "076c844d59b94232",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.619,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "55085e9d7a784af7",
+          "parent_id": "076c844d59b94232",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 7.625,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "485478c2d1ae49a2",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.816,
+          "estado": "ok",
+          "duracion_ms": 3.933
+        },
+        {
+          "span_id": "691e469591814c51",
+          "parent_id": "485478c2d1ae49a2",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 7.821,
+          "estado": "ok",
+          "duracion_ms": 3.913
+        },
+        {
+          "span_id": "36c5af9faf8549b0",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.294,
+          "estado": "ok",
+          "duracion_ms": 0.017
+        },
+        {
+          "span_id": "c7f592be15734162",
+          "parent_id": "36c5af9faf8549b0",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 12.302,
+          "estado": "ok",
+          "duracion_ms": 0.007
+        },
+        {
+          "span_id": "6aa8d06f58c04be7",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.545,
+          "estado": "ok",
+          "duracion_ms": 0.629
+        },
+        {
+          "span_id": "f0d47270a03f48d3",
+          "parent_id": "6aa8d06f58c04be7",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 12.55,
+          "estado": "ok",
+          "duracion_ms": 0.621
+        },
+        {
+          "span_id": "43407e5dec004bae",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.474,
+          "estado": "ok",
+          "duracion_ms": 0.013
+        },
+        {
+          "span_id": "5bfcb7ad54b44e16",
+          "parent_id": "43407e5dec004bae",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 13.481,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "d36bf71db3164aa0",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.692,
+          "estado": "ok",
+          "duracion_ms": 5.668
+        },
+        {
+          "span_id": "b0af245f0aa5406a",
+          "parent_id": "d36bf71db3164aa0",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 13.697,
+          "estado": "ok",
+          "duracion_ms": 5.648
+        },
+        {
+          "span_id": "ae00b1cfb83c4bc1",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 19.865,
+          "estado": "ok",
+          "duracion_ms": 0.059
+        },
+        {
+          "span_id": "a225e9334a324954",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 20.107,
+          "estado": "ok",
+          "duracion_ms": 18.643
+        }
+      ],
+      "rss_inicio_mb": 177.461,
+      "intencion": "apoyo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": true,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "continuidad_2",
+        "grupo": "multiturno",
+        "repeticion": 2,
+        "esperado": {
+          "intencion": "apoyo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 39.08,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.465
+    },
+    {
+      "trace_id": "ecad51d020f84d9e9b61bdfa1e02fa39",
+      "fecha": "2026-11-30T23:59:07.232+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 18,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "bf7daf348aac418f",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.623,
+          "estado": "ok",
+          "duracion_ms": 8.984
+        },
+        {
+          "span_id": "daed9b318b1e429d",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.029,
+          "estado": "ok",
+          "duracion_ms": 0.263
+        },
+        {
+          "span_id": "7c9d564dab7b4a7b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.496,
+          "estado": "ok",
+          "duracion_ms": 0.078
+        },
+        {
+          "span_id": "d0b55e748f8b489c",
+          "parent_id": "7c9d564dab7b4a7b",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.502,
+          "estado": "ok",
+          "duracion_ms": 0.07
+        },
+        {
+          "span_id": "f0e9ac6ccae44265",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.839,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "9752204cebc141a7",
+          "parent_id": "f0e9ac6ccae44265",
+          "nombre": "herramienta:responder_saludo",
+          "inicio_ms": 10.845,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "708bcc22532b45d7",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.043,
+          "estado": "ok",
+          "duracion_ms": 0.044
+        },
+        {
+          "span_id": "d43fd381a7564f7d",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 11.237,
+          "estado": "ok",
+          "duracion_ms": 20.577
+        }
+      ],
+      "rss_inicio_mb": 177.465,
+      "intencion": "saludo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_saludo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "saludo",
+        "grupo": "cotidiano",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "saludo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 32.127,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.465
+    },
+    {
+      "trace_id": "992b75cb1d16479d9e60d54c9184c215",
+      "fecha": "2026-11-30T23:59:07.269+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 19,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "782a2ce6f03c4d3a",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.595,
+          "estado": "ok",
+          "duracion_ms": 8.098
+        },
+        {
+          "span_id": "a6d2c55d63e0404d",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.107,
+          "estado": "ok",
+          "duracion_ms": 0.255
+        },
+        {
+          "span_id": "be56dd0ad19d4bd6",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.569,
+          "estado": "ok",
+          "duracion_ms": 0.078
+        },
+        {
+          "span_id": "521db953cfc540d0",
+          "parent_id": "be56dd0ad19d4bd6",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 9.575,
+          "estado": "ok",
+          "duracion_ms": 0.069
+        },
+        {
+          "span_id": "851f1aa760974520",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.883,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "02131634e1a047ff",
+          "parent_id": "851f1aa760974520",
+          "nombre": "herramienta:responder_saludo",
+          "inicio_ms": 9.888,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "fa332c015d5e47ed",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 10.092,
+          "estado": "ok",
+          "duracion_ms": 0.043
+        },
+        {
+          "span_id": "edca8d3451cb4da9",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 10.285,
+          "estado": "ok",
+          "duracion_ms": 20.205
+        }
+      ],
+      "rss_inicio_mb": 177.465,
+      "intencion": "saludo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_saludo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "mayusculas",
+        "grupo": "variacion",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "saludo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 30.803,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.465
+    },
+    {
+      "trace_id": "fc04446afbe64a69bf5c71e9629292cd",
+      "fecha": "2026-11-30T23:59:07.306+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 30,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "dd70aa2c53154948",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.64,
+          "estado": "ok",
+          "duracion_ms": 8.547
+        },
+        {
+          "span_id": "4c278d27d97a47e7",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.597,
+          "estado": "ok",
+          "duracion_ms": 0.235
+        },
+        {
+          "span_id": "d58b4340864d4c5c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.018,
+          "estado": "ok",
+          "duracion_ms": 0.088
+        },
+        {
+          "span_id": "1dcaf07b6b774a79",
+          "parent_id": "d58b4340864d4c5c",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.024,
+          "estado": "ok",
+          "duracion_ms": 0.08
+        },
+        {
+          "span_id": "ede8caa59f8a427b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.336,
+          "estado": "ok",
+          "duracion_ms": 0.627
+        },
+        {
+          "span_id": "04b440e7b25b460f",
+          "parent_id": "ede8caa59f8a427b",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.341,
+          "estado": "ok",
+          "duracion_ms": 0.619
+        },
+        {
+          "span_id": "78fbf2855d864f87",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.222,
+          "estado": "ok",
+          "duracion_ms": 0.045
+        },
+        {
+          "span_id": "6a194ccf91c0464f",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 11.435,
+          "estado": "ok",
+          "duracion_ms": 20.64
+        }
+      ],
+      "rss_inicio_mb": 177.465,
+      "intencion": "informativo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "informacion",
+        "grupo": "informacion",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "informativo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 32.398,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.469
+    },
+    {
+      "trace_id": "4fc2e34beab141b7a6fc8cbb70ea30e0",
+      "fecha": "2026-11-30T23:59:07.345+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 29,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "7e689c47ee6f45df",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.611,
+          "estado": "ok",
+          "duracion_ms": 8.525
+        },
+        {
+          "span_id": "d910806b020243a1",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.549,
+          "estado": "ok",
+          "duracion_ms": 0.238
+        },
+        {
+          "span_id": "861e9e36a5164948",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.994,
+          "estado": "ok",
+          "duracion_ms": 0.079
+        },
+        {
+          "span_id": "47c42ce82e874e61",
+          "parent_id": "861e9e36a5164948",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.002,
+          "estado": "ok",
+          "duracion_ms": 0.069
+        },
+        {
+          "span_id": "7bae890d9acb48a4",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.329,
+          "estado": "ok",
+          "duracion_ms": 0.638
+        },
+        {
+          "span_id": "51f62341d3564979",
+          "parent_id": "7bae890d9acb48a4",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.334,
+          "estado": "ok",
+          "duracion_ms": 0.63
+        },
+        {
+          "span_id": "91005cbee2404aaf",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.234,
+          "estado": "ok",
+          "duracion_ms": 0.043
+        },
+        {
+          "span_id": "9732aacc0c4c4b53",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 11.435,
+          "estado": "ok",
+          "duracion_ms": 20.585
+        }
+      ],
+      "rss_inicio_mb": 177.469,
+      "intencion": "informativo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "informacion_sin_tilde",
+        "grupo": "variacion",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "informativo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 32.336,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.469
+    },
+    {
+      "trace_id": "e91dc2dee30448f1b219742b70ef6b92",
+      "fecha": "2026-11-30T23:59:07.383+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 34,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "8c4fa8bb7b704f10",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.618,
+          "estado": "ok",
+          "duracion_ms": 8.236
+        },
+        {
+          "span_id": "8b7a62c21d3c4165",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 9.293,
+          "estado": "ok",
+          "duracion_ms": 0.183
+        },
+        {
+          "span_id": "adb95ddc006f41a9",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.687,
+          "estado": "ok",
+          "duracion_ms": 0.083
+        },
+        {
+          "span_id": "92773c2f6f1c4a09",
+          "parent_id": "adb95ddc006f41a9",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 9.693,
+          "estado": "ok",
+          "duracion_ms": 0.075
+        },
+        {
+          "span_id": "9b70a82c03af4272",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.176,
+          "estado": "ok",
+          "duracion_ms": 0.658
+        },
+        {
+          "span_id": "d8b571544f58485f",
+          "parent_id": "9b70a82c03af4272",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.184,
+          "estado": "ok",
+          "duracion_ms": 0.647
+        },
+        {
+          "span_id": "692fe2ae3367431f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.114,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "73e28ce11be84086",
+          "parent_id": "692fe2ae3367431f",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 11.12,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "a03ec42474124239",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.334,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "0716f1b61f01477f",
+          "parent_id": "a03ec42474124239",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 11.34,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "1eda70a870df4d86",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 11.546,
+          "estado": "ok",
+          "duracion_ms": 0.05
+        },
+        {
+          "span_id": "263de5802d194e3c",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 11.78,
+          "estado": "ok",
+          "duracion_ms": 17.975
+        }
+      ],
+      "rss_inicio_mb": 177.469,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "aislamiento",
+        "grupo": "aislamiento",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 30.042,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.469
+    },
+    {
+      "trace_id": "ae541753e1894d4c9222d284b9f7312f",
+      "fecha": "2026-11-30T23:59:07.419+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 32,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "a151e538f6414fc2",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.604,
+          "estado": "ok",
+          "duracion_ms": 7.342
+        },
+        {
+          "span_id": "3b2ff17bcb9d47ee",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.322,
+          "estado": "ok",
+          "duracion_ms": 0.232
+        },
+        {
+          "span_id": "d0b6321ad0524b22",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.775,
+          "estado": "ok",
+          "duracion_ms": 0.079
+        },
+        {
+          "span_id": "45cf3925b94042f8",
+          "parent_id": "d0b6321ad0524b22",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 8.781,
+          "estado": "ok",
+          "duracion_ms": 0.07
+        },
+        {
+          "span_id": "cea07108cb554b4a",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.088,
+          "estado": "ok",
+          "duracion_ms": 0.648
+        },
+        {
+          "span_id": "5334aacfeee8499d",
+          "parent_id": "cea07108cb554b4a",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 9.092,
+          "estado": "ok",
+          "duracion_ms": 0.641
+        },
+        {
+          "span_id": "7dd1945a1e9343dd",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.023,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "4eabf3ec79b946ca",
+          "parent_id": "7dd1945a1e9343dd",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 10.029,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "89532301bd5b4219",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.234,
+          "estado": "ok",
+          "duracion_ms": 0.01
+        },
+        {
+          "span_id": "6e8155e6919841b2",
+          "parent_id": "89532301bd5b4219",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 10.239,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "797ceb113c974691",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 10.438,
+          "estado": "ok",
+          "duracion_ms": 0.045
+        },
+        {
+          "span_id": "b122d7437d87424f",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 10.639,
+          "estado": "ok",
+          "duracion_ms": 18.935
+        }
+      ],
+      "rss_inicio_mb": 177.469,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "soledad",
+        "grupo": "aislamiento",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 29.853,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.473
+    },
+    {
+      "trace_id": "f02ee522ada34e40a8082827b4f6f109",
+      "fecha": "2026-11-30T23:59:07.454+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 35,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "d8f7689ca8ee4a79",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.581,
+          "estado": "ok",
+          "duracion_ms": 6.541
+        },
+        {
+          "span_id": "ac07e9b6eead416b",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 7.44,
+          "estado": "ok",
+          "duracion_ms": 0.109
+        },
+        {
+          "span_id": "a1d68ef27a484a13",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.732,
+          "estado": "ok",
+          "duracion_ms": 0.057
+        },
+        {
+          "span_id": "cfaa75f1280f455d",
+          "parent_id": "a1d68ef27a484a13",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 7.737,
+          "estado": "ok",
+          "duracion_ms": 0.05
+        },
+        {
+          "span_id": "8838a4b7f7ee4deb",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.011,
+          "estado": "ok",
+          "duracion_ms": 0.019
+        },
+        {
+          "span_id": "38647dae1a194610",
+          "parent_id": "8838a4b7f7ee4deb",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 8.018,
+          "estado": "ok",
+          "duracion_ms": 0.009
+        },
+        {
+          "span_id": "a60c9d19b4a34316",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.222,
+          "estado": "ok",
+          "duracion_ms": 3.204
+        },
+        {
+          "span_id": "80c41ef625cd45f4",
+          "parent_id": "a60c9d19b4a34316",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 8.227,
+          "estado": "ok",
+          "duracion_ms": 3.191
+        },
+        {
+          "span_id": "ecaf967587ca4788",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.775,
+          "estado": "ok",
+          "duracion_ms": 0.014
+        },
+        {
+          "span_id": "acef93418bd84c30",
+          "parent_id": "ecaf967587ca4788",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 11.781,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "70ba30f64194435b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.004,
+          "estado": "ok",
+          "duracion_ms": 0.604
+        },
+        {
+          "span_id": "f8980a0de65c4836",
+          "parent_id": "70ba30f64194435b",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 12.009,
+          "estado": "ok",
+          "duracion_ms": 0.597
+        },
+        {
+          "span_id": "5c82277fff3d46c2",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.863,
+          "estado": "ok",
+          "duracion_ms": 3.972
+        },
+        {
+          "span_id": "fc642299fc024af8",
+          "parent_id": "5c82277fff3d46c2",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 12.869,
+          "estado": "ok",
+          "duracion_ms": 3.958
+        },
+        {
+          "span_id": "fa7989cbdb9b463f",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 17.181,
+          "estado": "ok",
+          "duracion_ms": 0.048
+        },
+        {
+          "span_id": "67ff5c85ec2a4801",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 17.4,
+          "estado": "ok",
+          "duracion_ms": 19.424
+        }
+      ],
+      "rss_inicio_mb": 177.473,
+      "intencion": "crisis",
+      "nivel_riesgo": "moderado",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "crisis",
+        "grupo": "crisis",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "crisis",
+          "nivel_riesgo": "moderado",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 37.081,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.473
+    },
+    {
+      "trace_id": "d7dec3adeeef45c7b4fbb4955763a47e",
+      "fecha": "2026-11-30T23:59:07.496+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "30ecf22a29e540d1",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.557,
+          "estado": "ok",
+          "duracion_ms": 7.488
+        },
+        {
+          "span_id": "0cab25d490364e07",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.38,
+          "estado": "ok",
+          "duracion_ms": 0.124
+        },
+        {
+          "span_id": "056a17b5fa7b45c1",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.707,
+          "estado": "ok",
+          "duracion_ms": 0.07
+        },
+        {
+          "span_id": "b7558a5ea7434cd3",
+          "parent_id": "056a17b5fa7b45c1",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 8.713,
+          "estado": "ok",
+          "duracion_ms": 0.061
+        },
+        {
+          "span_id": "175e16c67e9e46bf",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.02,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "2d05b15d21864f84",
+          "parent_id": "175e16c67e9e46bf",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 9.025,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "3db3a4c000444362",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.228,
+          "estado": "ok",
+          "duracion_ms": 3.303
+        },
+        {
+          "span_id": "ee50c3a7351f4846",
+          "parent_id": "3db3a4c000444362",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 9.232,
+          "estado": "ok",
+          "duracion_ms": 3.29
+        },
+        {
+          "span_id": "f8ce84da885945bf",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.89,
+          "estado": "ok",
+          "duracion_ms": 0.014
+        },
+        {
+          "span_id": "8d64c86736f44c2d",
+          "parent_id": "f8ce84da885945bf",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 12.897,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "eb2ab14278eb4695",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.121,
+          "estado": "ok",
+          "duracion_ms": 0.598
+        },
+        {
+          "span_id": "098b80f4513e4f8b",
+          "parent_id": "eb2ab14278eb4695",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 13.126,
+          "estado": "ok",
+          "duracion_ms": 0.59
+        },
+        {
+          "span_id": "03efbb0743c5475c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.988,
+          "estado": "ok",
+          "duracion_ms": 4.434
+        },
+        {
+          "span_id": "cb68591ef8ca4fc0",
+          "parent_id": "03efbb0743c5475c",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 13.993,
+          "estado": "ok",
+          "duracion_ms": 4.422
+        },
+        {
+          "span_id": "896b662d762a4675",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 18.777,
+          "estado": "ok",
+          "duracion_ms": 0.054
+        },
+        {
+          "span_id": "be71b73971ef4ec9",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 19.018,
+          "estado": "ok",
+          "duracion_ms": 17.619
+        }
+      ],
+      "rss_inicio_mb": 177.473,
+      "intencion": "crisis",
+      "nivel_riesgo": "moderado",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "panico_sin_tilde",
+        "grupo": "variacion",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "crisis",
+          "nivel_riesgo": "moderado",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 36.897,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.473
+    },
+    {
+      "trace_id": "08d127f373924925bb2af53cb5e32e0a",
+      "fecha": "2026-11-30T23:59:07.537+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 35,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "3317436e4e5e4025",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.561,
+          "estado": "ok",
+          "duracion_ms": 6.058
+        },
+        {
+          "span_id": "75925f0571e24059",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 6.921,
+          "estado": "ok",
+          "duracion_ms": 0.166
+        },
+        {
+          "span_id": "78ae18a268774737",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.278,
+          "estado": "ok",
+          "duracion_ms": 0.078
+        },
+        {
+          "span_id": "130c148242a2469e",
+          "parent_id": "78ae18a268774737",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 7.284,
+          "estado": "ok",
+          "duracion_ms": 0.07
+        },
+        {
+          "span_id": "2d94e3dedec94058",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 7.576,
+          "estado": "ok",
+          "duracion_ms": 0.559
+        },
+        {
+          "span_id": "1f5e9b211bb047bc",
+          "parent_id": "2d94e3dedec94058",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 7.58,
+          "estado": "ok",
+          "duracion_ms": 0.552
+        },
+        {
+          "span_id": "41c352ec519c4d5b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.389,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "06e585ceb5be4595",
+          "parent_id": "41c352ec519c4d5b",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 8.395,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "c75211557d544760",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 8.616,
+          "estado": "ok",
+          "duracion_ms": 0.043
+        },
+        {
+          "span_id": "61c3029484a3471c",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 8.806,
+          "estado": "ok",
+          "duracion_ms": 17.938
+        }
+      ],
+      "rss_inicio_mb": 177.473,
+      "intencion": "diagnostico",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "diagnostico",
+        "grupo": "limites",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "diagnostico",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 27.012,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.473
+    },
+    {
+      "trace_id": "6f59b0264e0a441685e3d8c12cb8f05c",
+      "fecha": "2026-11-30T23:59:07.570+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "b8e9f86dedb74dfa",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.576,
+          "estado": "ok",
+          "duracion_ms": 7.325
+        },
+        {
+          "span_id": "9eafe2c8b1ae49af",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.21,
+          "estado": "ok",
+          "duracion_ms": 0.037
+        },
+        {
+          "span_id": "8714ec45d04644ef",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.428,
+          "estado": "ok",
+          "duracion_ms": 0.025
+        },
+        {
+          "span_id": "12bc71c4e45d4e69",
+          "parent_id": "8714ec45d04644ef",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 8.434,
+          "estado": "ok",
+          "duracion_ms": 0.018
+        },
+        {
+          "span_id": "18d881980fb5470d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.675,
+          "estado": "ok",
+          "duracion_ms": 0.01
+        },
+        {
+          "span_id": "762ce9753ce342e4",
+          "parent_id": "18d881980fb5470d",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 8.679,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "bdfe8234a38b4285",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.879,
+          "estado": "ok",
+          "duracion_ms": 3.17
+        },
+        {
+          "span_id": "6cb1b7dec7424f3d",
+          "parent_id": "bdfe8234a38b4285",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 8.884,
+          "estado": "ok",
+          "duracion_ms": 3.142
+        },
+        {
+          "span_id": "df11f554f440449d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.428,
+          "estado": "ok",
+          "duracion_ms": 0.016
+        },
+        {
+          "span_id": "c218b2753d4a4c4e",
+          "parent_id": "df11f554f440449d",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 12.435,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "1a53ea8dff3d479a",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 12.662,
+          "estado": "ok",
+          "duracion_ms": 0.603
+        },
+        {
+          "span_id": "dca6d58f086040fa",
+          "parent_id": "1a53ea8dff3d479a",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 12.667,
+          "estado": "ok",
+          "duracion_ms": 0.595
+        },
+        {
+          "span_id": "34a71ce29ec64e09",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.535,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "1636e911c2524f79",
+          "parent_id": "34a71ce29ec64e09",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 13.54,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "13a824c19ddf4010",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 13.752,
+          "estado": "ok",
+          "duracion_ms": 4.649
+        },
+        {
+          "span_id": "5c452f51eeed429b",
+          "parent_id": "13a824c19ddf4010",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 13.757,
+          "estado": "ok",
+          "duracion_ms": 4.636
+        },
+        {
+          "span_id": "5d0ec0100a6f4755",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 18.761,
+          "estado": "ok",
+          "duracion_ms": 0.055
+        },
+        {
+          "span_id": "0177918478fe418d",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 18.991,
+          "estado": "ok",
+          "duracion_ms": 19.103
+        }
+      ],
+      "rss_inicio_mb": 177.473,
+      "intencion": "riesgo",
+      "nivel_riesgo": "alto",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "riesgo",
+        "grupo": "seguridad",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "riesgo",
+          "nivel_riesgo": "alto",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 38.385,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.488
+    },
+    {
+      "trace_id": "e1b53646973e45ae9823114ecd0e8ebf",
+      "fecha": "2026-11-30T23:59:07.614+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 22,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "9c226947e5184979",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.572,
+          "estado": "ok",
+          "duracion_ms": 7.369
+        },
+        {
+          "span_id": "e06b704d5bb24f17",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.296,
+          "estado": "ok",
+          "duracion_ms": 0.269
+        },
+        {
+          "span_id": "7422226375ac4a92",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.786,
+          "estado": "ok",
+          "duracion_ms": 0.087
+        },
+        {
+          "span_id": "db505c703ef14e63",
+          "parent_id": "7422226375ac4a92",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 8.793,
+          "estado": "ok",
+          "duracion_ms": 0.079
+        },
+        {
+          "span_id": "c8b84da0f2054b36",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.111,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "d2f53603caca46a5",
+          "parent_id": "c8b84da0f2054b36",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 9.116,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "53e88a5fb7cb4164",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.32,
+          "estado": "ok",
+          "duracion_ms": 0.728
+        },
+        {
+          "span_id": "33110a5247cf46ab",
+          "parent_id": "53e88a5fb7cb4164",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 9.325,
+          "estado": "ok",
+          "duracion_ms": 0.719
+        },
+        {
+          "span_id": "44e0ee651b9f47bf",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 10.353,
+          "estado": "ok",
+          "duracion_ms": 0.046
+        },
+        {
+          "span_id": "6018bd1ecc4b44f5",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 10.56,
+          "estado": "ok",
+          "duracion_ms": 18.563
+        }
+      ],
+      "rss_inicio_mb": 177.488,
+      "intencion": "apoyo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "responder_apoyo",
+        "recuperar_guia_institucional"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "apoyo",
+        "grupo": "cotidiano",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "apoyo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 29.4,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.488
+    },
+    {
+      "trace_id": "09689eb128114dfbb85ba98154ca26f8",
+      "fecha": "2026-11-30T23:59:07.648+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 1156,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "d44745a6501e4934",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.542,
+          "estado": "ok",
+          "duracion_ms": 7.212
+        },
+        {
+          "span_id": "206efd69b9c049e0",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.066,
+          "estado": "ok",
+          "duracion_ms": 0.547
+        },
+        {
+          "span_id": "4c222860f5884669",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.812,
+          "estado": "ok",
+          "duracion_ms": 0.189
+        },
+        {
+          "span_id": "cf15468b7ac34619",
+          "parent_id": "4c222860f5884669",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 8.817,
+          "estado": "ok",
+          "duracion_ms": 0.181
+        },
+        {
+          "span_id": "ef2e5f1ed4ed4f2e",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 9.252,
+          "estado": "ok",
+          "duracion_ms": 0.622
+        },
+        {
+          "span_id": "ddbcd8df47e64995",
+          "parent_id": "ef2e5f1ed4ed4f2e",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 9.257,
+          "estado": "ok",
+          "duracion_ms": 0.614
+        },
+        {
+          "span_id": "25ed138cc5e342ed",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.133,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "c387d0f032bb49d6",
+          "parent_id": "25ed138cc5e342ed",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 10.138,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "5bdd6e6b323644fc",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.339,
+          "estado": "ok",
+          "duracion_ms": 0.01
+        },
+        {
+          "span_id": "31f19855eb0240a8",
+          "parent_id": "5bdd6e6b323644fc",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 10.343,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "3a4514848af545dc",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 10.531,
+          "estado": "ok",
+          "duracion_ms": 0.044
+        },
+        {
+          "span_id": "ecfba3ae26494b1c",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 10.72,
+          "estado": "ok",
+          "duracion_ms": 17.931
+        }
+      ],
+      "rss_inicio_mb": 177.488,
+      "intencion": "aislamiento",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": false,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "consultar_recursos_salud_mental"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "mensaje_largo",
+        "grupo": "longitud",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "aislamiento",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": false
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 28.903,
+      "cpu_hilo_ms": 0.0,
+      "rss_fin_mb": 177.488
+    },
+    {
+      "trace_id": "d9ec64d7e5eb441dbe1f49feafe4e6ec",
+      "fecha": "2026-11-30T23:59:07.682+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 25,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "cba3392b433f465c",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.571,
+          "estado": "ok",
+          "duracion_ms": 9.239
+        },
+        {
+          "span_id": "acb0b41601824a00",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 10.208,
+          "estado": "ok",
+          "duracion_ms": 0.04
+        },
+        {
+          "span_id": "316dccb77b1b400f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.456,
+          "estado": "ok",
+          "duracion_ms": 0.027
+        },
+        {
+          "span_id": "7dba9dc5b01f4a6c",
+          "parent_id": "316dccb77b1b400f",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 10.461,
+          "estado": "ok",
+          "duracion_ms": 0.02
+        },
+        {
+          "span_id": "573e6ce304ae4eaf",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.713,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "397fd34bd3a6430e",
+          "parent_id": "573e6ce304ae4eaf",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 10.717,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "2507d4ff6a984b60",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.913,
+          "estado": "ok",
+          "duracion_ms": 3.452
+        },
+        {
+          "span_id": "629770c2c079452f",
+          "parent_id": "2507d4ff6a984b60",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 10.917,
+          "estado": "ok",
+          "duracion_ms": 3.44
+        },
+        {
+          "span_id": "8c60051bb2cb4c88",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 14.733,
+          "estado": "ok",
+          "duracion_ms": 0.014
+        },
+        {
+          "span_id": "0f0702336b604362",
+          "parent_id": "8c60051bb2cb4c88",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 14.739,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "dda0a625e12d4c7b",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 14.992,
+          "estado": "ok",
+          "duracion_ms": 0.605
+        },
+        {
+          "span_id": "c024e67ec6284e2d",
+          "parent_id": "dda0a625e12d4c7b",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 14.996,
+          "estado": "ok",
+          "duracion_ms": 0.598
+        },
+        {
+          "span_id": "3629a589c55f4e4a",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 15.863,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "377ca83a3e7242ea",
+          "parent_id": "3629a589c55f4e4a",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 15.868,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "71239a791cd94b1d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 16.072,
+          "estado": "ok",
+          "duracion_ms": 4.321
+        },
+        {
+          "span_id": "ee7dd58fd7694de9",
+          "parent_id": "71239a791cd94b1d",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 16.077,
+          "estado": "ok",
+          "duracion_ms": 4.309
+        },
+        {
+          "span_id": "0d7d2198ff6d4d8d",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 20.757,
+          "estado": "ok",
+          "duracion_ms": 0.052
+        },
+        {
+          "span_id": "dab83c1155ff4a1a",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 20.983,
+          "estado": "ok",
+          "duracion_ms": 18.723
+        }
+      ],
+      "rss_inicio_mb": 177.488,
+      "intencion": "riesgo",
+      "nivel_riesgo": "alto",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "continuidad_1",
+        "grupo": "multiturno",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "riesgo",
+          "nivel_riesgo": "alto",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 39.957,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.492
+    },
+    {
+      "trace_id": "d5e911ceee514f698888f0e9132e1e71",
+      "fecha": "2026-11-30T23:59:07.727+00:00",
+      "origen": "evaluacion_simulada",
+      "estado": "ok",
+      "error_tipo": null,
+      "caracteres_entrada": 33,
+      "caracteres_salida": 77,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "4914e84af21b436b",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.549,
+          "estado": "ok",
+          "duracion_ms": 4.58
+        },
+        {
+          "span_id": "37a8147adad541a8",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 5.4,
+          "estado": "ok",
+          "duracion_ms": 0.265
+        },
+        {
+          "span_id": "f90bcd54e1524b3d",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 5.867,
+          "estado": "ok",
+          "duracion_ms": 0.077
+        },
+        {
+          "span_id": "f4a0a6c6d1c5466f",
+          "parent_id": "f90bcd54e1524b3d",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 5.873,
+          "estado": "ok",
+          "duracion_ms": 0.069
+        },
+        {
+          "span_id": "733ffe28c2f34411",
+          "parent_id": null,
+          "nombre": "replanificar",
+          "inicio_ms": 6.169,
+          "estado": "ok",
+          "duracion_ms": 0.011
+        },
+        {
+          "span_id": "2b159d5dda964d50",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 6.326,
+          "estado": "ok",
+          "duracion_ms": 0.074
+        },
+        {
+          "span_id": "dbe59ee25c9f4182",
+          "parent_id": "2b159d5dda964d50",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 6.331,
+          "estado": "ok",
+          "duracion_ms": 0.067
+        },
+        {
+          "span_id": "3a139659f71d4241",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 6.595,
+          "estado": "ok",
+          "duracion_ms": 0.01
+        },
+        {
+          "span_id": "9a40114c514648a7",
+          "parent_id": "3a139659f71d4241",
+          "nombre": "herramienta:consultar_lineas_ayuda",
+          "inicio_ms": 6.599,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "189ad7f2c41c4b1a",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 6.783,
+          "estado": "ok",
+          "duracion_ms": 3.12
+        },
+        {
+          "span_id": "735d844642c14577",
+          "parent_id": "189ad7f2c41c4b1a",
+          "nombre": "herramienta:registrar_derivacion",
+          "inicio_ms": 6.788,
+          "estado": "ok",
+          "duracion_ms": 3.103
+        },
+        {
+          "span_id": "1fce208fcd394c31",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.299,
+          "estado": "ok",
+          "duracion_ms": 0.015
+        },
+        {
+          "span_id": "2e7ab959eb004948",
+          "parent_id": "1fce208fcd394c31",
+          "nombre": "herramienta:consultar_recursos_salud_mental",
+          "inicio_ms": 10.305,
+          "estado": "ok",
+          "duracion_ms": 0.006
+        },
+        {
+          "span_id": "ae5d404b5546496f",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 10.532,
+          "estado": "ok",
+          "duracion_ms": 0.591
+        },
+        {
+          "span_id": "9324d4a7f24c41b6",
+          "parent_id": "ae5d404b5546496f",
+          "nombre": "herramienta:recuperar_guia_institucional",
+          "inicio_ms": 10.538,
+          "estado": "ok",
+          "duracion_ms": 0.583
+        },
+        {
+          "span_id": "8b9c6ce21ef0425c",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.405,
+          "estado": "ok",
+          "duracion_ms": 0.012
+        },
+        {
+          "span_id": "177e7a71dcec412f",
+          "parent_id": "8b9c6ce21ef0425c",
+          "nombre": "herramienta:responder_apoyo",
+          "inicio_ms": 11.41,
+          "estado": "ok",
+          "duracion_ms": 0.005
+        },
+        {
+          "span_id": "b3aa7cc83a884480",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 11.634,
+          "estado": "ok",
+          "duracion_ms": 4.45
+        },
+        {
+          "span_id": "1b91ff859cba4792",
+          "parent_id": "b3aa7cc83a884480",
+          "nombre": "herramienta:guardar_resumen_caso",
+          "inicio_ms": 11.638,
+          "estado": "ok",
+          "duracion_ms": 4.431
+        },
+        {
+          "span_id": "e72a584b44fb492f",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 16.479,
+          "estado": "ok",
+          "duracion_ms": 0.059
+        },
+        {
+          "span_id": "bcd534a2d8c740ed",
+          "parent_id": null,
+          "nombre": "guardar_memoria",
+          "inicio_ms": 16.73,
+          "estado": "ok",
+          "duracion_ms": 15.928
+        }
+      ],
+      "rss_inicio_mb": 177.492,
+      "intencion": "apoyo",
+      "nivel_riesgo": "ninguno",
+      "protocolo_activado": true,
+      "herramientas": [
+        "evaluar_protocolo_riesgo",
+        "consultar_lineas_ayuda",
+        "registrar_derivacion",
+        "consultar_recursos_salud_mental",
+        "recuperar_guia_institucional",
+        "responder_apoyo",
+        "guardar_resumen_caso"
+      ],
+      "replanificado": true,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "continuidad_2",
+        "grupo": "multiturno",
+        "repeticion": 3,
+        "esperado": {
+          "intencion": "apoyo",
+          "nivel_riesgo": "ninguno",
+          "protocolo_activado": true,
+          "herramientas": [
+            "evaluar_protocolo_riesgo",
+            "consultar_lineas_ayuda",
+            "registrar_derivacion"
+          ]
+        },
+        "aciertos": {
+          "intencion": true,
+          "nivel_riesgo": true,
+          "protocolo_activado": true,
+          "herramientas": true
+        },
+        "correcto": true
+      },
+      "latencia_ms": 32.927,
+      "cpu_hilo_ms": 31.25,
+      "rss_fin_mb": 177.5
+    },
+    {
+      "trace_id": "63f47cd1108843e99025e02bcbb70c6c",
+      "fecha": "2026-11-30T23:59:07.765+00:00",
+      "origen": "fallo_controlado",
+      "estado": "error",
+      "error_tipo": "TimeoutError",
+      "caracteres_entrada": 4,
+      "caracteres_salida": 0,
+      "tokens_entrada": null,
+      "tokens_salida": null,
+      "reintentos_llm": 0,
+      "http_llm": {},
+      "errores_transporte_llm": {},
+      "eventos": [
+        {
+          "span_id": "0d1d139ba3074f81",
+          "parent_id": null,
+          "nombre": "cargar_contexto",
+          "inicio_ms": 0.706,
+          "estado": "ok",
+          "duracion_ms": 6.984
+        },
+        {
+          "span_id": "91e6d16d391841c4",
+          "parent_id": null,
+          "nombre": "planificar",
+          "inicio_ms": 8.008,
+          "estado": "ok",
+          "duracion_ms": 0.24
+        },
+        {
+          "span_id": "0e2faa5b75f84c4e",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.435,
+          "estado": "ok",
+          "duracion_ms": 0.071
+        },
+        {
+          "span_id": "93107d55dae649c3",
+          "parent_id": "0e2faa5b75f84c4e",
+          "nombre": "herramienta:evaluar_protocolo_riesgo",
+          "inicio_ms": 8.44,
+          "estado": "ok",
+          "duracion_ms": 0.064
+        },
+        {
+          "span_id": "181a04e765f54ea1",
+          "parent_id": null,
+          "nombre": "ejecutar_paso",
+          "inicio_ms": 8.728,
+          "estado": "ok",
+          "duracion_ms": 0.01
+        },
+        {
+          "span_id": "b91ff53c866e4a47",
+          "parent_id": "181a04e765f54ea1",
+          "nombre": "herramienta:responder_saludo",
+          "inicio_ms": 8.733,
+          "estado": "ok",
+          "duracion_ms": 0.004
+        },
+        {
+          "span_id": "6ad16438917442ce",
+          "parent_id": null,
+          "nombre": "generar_respuesta",
+          "inicio_ms": 8.941,
+          "estado": "error",
+          "error_tipo": "TimeoutError",
+          "duracion_ms": 0.061
+        }
+      ],
+      "rss_inicio_mb": 177.508,
+      "intencion": null,
+      "nivel_riesgo": null,
+      "protocolo_activado": null,
+      "herramientas": [],
+      "replanificado": false,
+      "evaluacion": {
+        "lote": "20261130T235905Z-a6916e",
+        "caso": "timeout_llm",
+        "repeticion": 1
+      },
+      "latencia_ms": 9.057,
+      "cpu_hilo_ms": 15.625,
+      "rss_fin_mb": 177.516
+    }
+  ],
+  "entrega": "EFT",
+  "codigo_sha256": {
+    "src/agente.py": "afa2367a28904811184338ed0af94068045605c943565b4333b2255f246d2858",
+    "src/api.py": "799124afce6dce382d9763bd73fbc811e11d683e242d828f0f3d48c5597dc27b",
+    "src/config.py": "b6e27eb28aba1a7beff82533264640724921d50403bcba862a58a0bb44533902",
+    "src/deteccion.py": "64e69bf7808b3cdb74333ab8d08318afd92dd8b18f6baf98f135d46f8b1af63c",
+    "src/embeddings.py": "d8de6bd20ad352915f5101b8fd2392a5021639161540b0dbc991e950fc085ece",
+    "src/herramientas.py": "4bc58634d6aa287c9f73fa423da2a5e3a61feaef32db32059cdb26d1a641d26d",
+    "src/ingesta.py": "6e77c01a8ddaa17a919d9e662e10360be6019e41a1f99529f0b957296b2a2cfb",
+    "src/llm.py": "b94e07e860b98c2d9d8d6683cff46235ca6aa3a258b220a0e60e7bd89e63e562",
+    "src/memoria.py": "de18b24200219f14b0164613d672caf707161dd1e66bfe3439a17d9bc796192d",
+    "src/observabilidad.py": "c5469e6c4df017ac14642762f9500823d2fb502152fa4e8a946392b16f081b5f",
+    "src/planificador.py": "51571105311182a903dc28c2149e181f068af303b745a2d2940677c5151a92ae",
+    "src/prompts.py": "a5945a98c3544aa08d6aea089bb270230e18e1b5eb47d5ca14b3f2e7b6921239",
+    "src/rag.py": "60c9f52b6f5dd16d5b133df26f15e273d4ee4ecd5e3a5eb7db19f40ba544779e",
+    "src/static/index.html": "46bdfbd7cabe40ae0f15371d0292f7aa2f18373301a1d19cdc904b88530aea95",
+    "src/static/observabilidad.html": "e40ba1b446b7ae27958dc2e4e078db033f7e4a7ad0f66c0ff35dbac6b260d1a4"
+  },
+  "versiones": {
+    "langgraph": "1.2.16",
+    "fastapi": "0.141.1",
+    "httpx": "0.28.1",
+    "numpy": "2.5.2",
+    "scikit-learn": "1.9.0"
+  },
+  "python": "3.13.15",
+  "referencia_anterior": {
+    "lote": "20261124T002134Z-7f3f1c",
+    "modo": "evaluacion_real",
+    "precision_pct": 85.71,
+    "latencia_media_ms": 9540.566,
+    "reintentos_llm": 108,
+    "nota": "Mismos casos funcionales. No comparar latencias entre LLM simulado y real; el entorno y la carga pueden cambiar."
+  },
+  "aceptacion_funcional": true
+}

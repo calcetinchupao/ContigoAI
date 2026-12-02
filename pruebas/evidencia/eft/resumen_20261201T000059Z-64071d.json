@@ -1,0 +1,18 @@
+{
+  "lote": "20261201T000059Z-64071d",
+  "modo": "evaluacion_real",
+  "embeddings": "tfidf",
+  "correctos": 42,
+  "total": 42,
+  "precision_pct": 100.0,
+  "consistencia_pct": 100.0,
+  "latencia_media_ms": 8830.781,
+  "latencia_p95_ms": 17921.364,
+  "reintentos_llm": 99,
+  "http_llm": {
+    "200": 42,
+    "429": 99
+  },
+  "aceptacion_funcional": true,
+  "alcance": "Decisiones del agente en casos sintéticos; no evalúa calidad clínica ni semántica del texto."
+}
